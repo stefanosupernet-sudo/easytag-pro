@@ -1,1 +1,889 @@
-{"exportFormatVersion":2,"exportTime":"2023-11-26 12:27:01","containerVersion":{"path":"accounts/6197294418/containers/171078009/versions/9","accountId":"6197294418","containerId":"171078009","containerVersionId":"9","name":"Tag WA spostato","description":"Spostato il Tag di WA nella cartella dei contatti per formare il pacchetto social e contatti in un unico Json","container":{"path":"accounts/6197294418/containers/171078009","accountId":"6197294418","containerId":"171078009","name":"Universale EasyTAG","publicId":"GTM-MC6BB25L","usageContext":["WEB"],"fingerprint":"1700073300831","tagManagerUrl":"https://tagmanager.google.com/#/container/accounts/6197294418/containers/171078009/workspaces?apiLink=container","features":{"supportUserPermissions":true,"supportEnvironments":true,"supportWorkspaces":true,"supportGtagConfigs":false,"supportBuiltInVariables":true,"supportClients":false,"supportFolders":true,"supportTags":true,"supportTemplates":true,"supportTriggers":true,"supportVariables":true,"supportVersions":true,"supportZones":true,"supportTransformations":false},"tagIds":["GTM-MC6BB25L"]},"tag":[{"accountId":"6197294418","containerId":"171078009","tagId":"36","name":"Tag Chiamate - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1700999166692","firingTriggerId":["35"],"parentFolderId":"30","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"38","name":"Linker Conversioni - EasyTag","type":"gclidw","parameter":[{"type":"BOOLEAN","key":"enableCrossDomain","value":"false"},{"type":"BOOLEAN","key":"enableUrlPassthrough","value":"true"},{"type":"BOOLEAN","key":"enableCookieOverrides","value":"false"}],"fingerprint":"1700999039481","firingTriggerId":["2147479553"],"parentFolderId":"21","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"43","name":"Tag Mail - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1700999183940","firingTriggerId":["31"],"parentFolderId":"30","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"53","name":"Tag WhatsApp - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1701001405530","firingTriggerId":["39","46"],"parentFolderId":"30","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}}],"trigger":[{"accountId":"6197294418","containerId":"171078009","triggerId":"31","name":"Click Solo link - Mail - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"mailto:"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338854798","parentFolderId":"30"},{"accountId":"6197294418","containerId":"171078009","triggerId":"35","name":"Click Solo link - Chiamate - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"tel:"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338814955","parentFolderId":"30"},{"accountId":"6197294418","containerId":"171078009","triggerId":"39","name":"Click Solo link - WhatsApp wa.me - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"wa.me"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1701001403099","parentFolderId":"30"},{"accountId":"6197294418","containerId":"171078009","triggerId":"46","name":"Click Solo link - WhatsApp - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"whatsapp"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1701001397858","parentFolderId":"30"}],"variable":[{"accountId":"6197294418","containerId":"171078009","variableId":"56","name":"ID Conversione - EasyTag","type":"c","parameter":[{"type":"TEMPLATE","key":"value","value":"0000000000"}],"fingerprint":"1700999946234","parentFolderId":"21","formatValue":{}}],"folder":[{"accountId":"6197294418","containerId":"171078009","folderId":"21","name":"Configurazione","fingerprint":"1700998893212"},{"accountId":"6197294418","containerId":"171078009","folderId":"30","name":"Contatti ITA","fingerprint":"1700073652671"}],"builtInVariable":[{"accountId":"6197294418","containerId":"171078009","type":"PAGE_URL","name":"Page URL"},{"accountId":"6197294418","containerId":"171078009","type":"PAGE_HOSTNAME","name":"Page Hostname"},{"accountId":"6197294418","containerId":"171078009","type":"PAGE_PATH","name":"Page Path"},{"accountId":"6197294418","containerId":"171078009","type":"REFERRER","name":"Referrer"},{"accountId":"6197294418","containerId":"171078009","type":"EVENT","name":"Event"},{"accountId":"6197294418","containerId":"171078009","type":"CLICK_URL","name":"Click URL"}],"fingerprint":"1701001483185","tagManagerUrl":"https://tagmanager.google.com/#/versions/accounts/6197294418/containers/171078009/versions/9?apiLink=version"}}
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-11-30 12:30:00",
+    "containerVersion": {
+        "path": "accounts/6197294418/containers/171078009/versions/9",
+        "accountId": "6197294418",
+        "containerId": "171078009",
+        "containerVersionId": "9",
+        "name": "Contatti 3in1 v2 - regex ancorate, copertura estesa",
+        "description": "Trigger Link Click con regex ancorata (mailto/tel/WhatsApp), schemi e domini alternativi (callto, sip, facetime, wa.link, api/web/chat.whatsapp.com, intent), fallback per elementi non-link, click centrale, link in shadow DOM e copia di email/telefono. ID e etichette conversione restano placeholder.",
+        "container": {
+            "path": "accounts/6197294418/containers/171078009",
+            "accountId": "6197294418",
+            "containerId": "171078009",
+            "name": "Universale EasyTAG",
+            "publicId": "GTM-MC6BB25L",
+            "usageContext": [
+                "WEB"
+            ],
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6197294418/containers/171078009/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-MC6BB25L"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "36",
+                "name": "Tag Chiamate - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "35",
+                    "202",
+                    "205"
+                ],
+                "parentFolderId": "30",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "38",
+                "name": "Linker Conversioni - EasyTag",
+                "type": "gclidw",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableCrossDomain",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableUrlPassthrough",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableCookieOverrides",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "2147479553"
+                ],
+                "parentFolderId": "21",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "43",
+                "name": "Tag Mail - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "31",
+                    "201",
+                    "204"
+                ],
+                "parentFolderId": "30",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "53",
+                "name": "Tag WhatsApp - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "39",
+                    "46",
+                    "203",
+                    "206"
+                ],
+                "parentFolderId": "30",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "221",
+                "name": "Listener Contatti Alternativi - EasyTag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n(function () {\n  if (window.__easytagContactAlt) { return; }\n  window.__easytagContactAlt = true;\n  var NETS = [\n    {n:'mail',re:/^mailto:/i},\n    {n:'tel',re:/^(tel|callto|sip|sips|facetime|facetime-audio):/i},\n    {n:'wa',re:/(^https?:\\/\\/([a-z0-9-]+\\.)*(wa\\.me|wa\\.link)(:\\d+)?([\\/?#]|$))|(^https?:\\/\\/([a-z0-9-]+\\.)*(whatsapp\\.com)(:\\d+)?([\\/?#]|$)|^whatsapp(-business)?:|^intent:\\/\\/.*com\\.whatsapp)/i}\n  ];\n  window.dataLayer = window.dataLayer || [];\n  function netOf(url) {\n    if (!url) { return null; }\n    for (var i = 0; i < NETS.length; i++) { if (NETS[i].re.test(url)) { return NETS[i].n; } }\n    return null;\n  }\n  function push(n, how) {\n    window.dataLayer.push({ event: 'easytag_contact_alt_' + n, easytag_contact_how: how });\n  }\n  function anchorOf(el) {\n    while (el && el.nodeType === 1 && el.tagName !== 'A') { el = el.parentNode; }\n    return (el && el.nodeType === 1 && el.href) ? el : null;\n  }\n  // 1) click centrale su mailto / tel / WhatsApp\n  document.addEventListener('auxclick', function (e) {\n    if (e.button !== 1) { return; }\n    var a = anchorOf(e.target);\n    var n = a && netOf(a.href);\n    if (n) { push(n, 'auxclick'); }\n  }, true);\n  // 2) link dentro shadow DOM aperto (widget WhatsApp flottanti, ecc.): GTM li vede solo come \"host\"\n  document.addEventListener('click', function (e) {\n    var p = e.composedPath ? e.composedPath() : [];\n    for (var i = 0; i < p.length; i++) {\n      var el = p[i];\n      if (el && el.tagName === 'A' && el.href) {\n        if (el.getRootNode && el.getRootNode() !== document) {\n          var n = netOf(el.href);\n          if (n) { push(n, 'shadow'); }\n        }\n        return;\n      }\n    }\n  }, true);\n  // 3) copia di un indirizzo email o di un numero di telefono selezionato nella pagina (nessun dato personale viene inviato)\n  document.addEventListener('copy', function (e) {\n    var t = e.target;\n    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) { return; }\n    var s = String(window.getSelection ? window.getSelection() : '').replace(/^\\s+|\\s+$/g, '');\n    if (!s || s.length > 80) { return; }\n    s = s.replace(/^(e-?mail|mail|pec)\\.?:?\\s*/i, '').replace(/^(tel|telefono|phone|cell|mobile|whatsapp)\\.?:?\\s*/i, '');\n    if (/^[^\\s@<>()]+@[^\\s@<>()]+\\.[a-z]{2,}$/i.test(s)) { push('mail', 'copy'); return; }\n    if (/^\\+?[\\d\\s().\\-]{8,24}$/.test(s)) {\n      var d = s.replace(/\\D/g, '');\n      var isDate = /^\\d{4}-\\d{1,2}-\\d{1,2}$/.test(s) || /^\\d{1,2}[.\\-]\\d{1,2}[.\\-]\\d{2,4}$/.test(s);\n      var plainVat = /^\\d{11}$/.test(s);\n      if (!isDate && !plainVat && d.length >= 8 && d.length <= 15) { push('tel', 'copy'); }\n    }\n  }, true);\n})();\n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "120"
+                ],
+                "parentFolderId": "90",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            }
+        ],
+        "trigger": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "31",
+                "name": "Click Solo link - Mail - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^mailto:"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "30"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "35",
+                "name": "Click Solo link - Chiamate - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^(tel|callto|sip|sips|facetime|facetime-audio):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "30"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "39",
+                "name": "Click Solo link - WhatsApp wa.me - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(wa\\.me|wa\\.link)(:\\d+)?([\\/?#]|$)"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "30"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "46",
+                "name": "Click Solo link - WhatsApp - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(whatsapp\\.com)(:\\d+)?([\\/?#]|$)|^whatsapp(-business)?:|^intent:\\/\\/.*com\\.whatsapp"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "30"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "201",
+                "name": "Click Elemento (non link) - Mail - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^mailto:|^(tel|callto|sip|sips|facetime|facetime-audio):|^https?:\\/\\/([a-z0-9-]+\\.)*(wa\\.me|wa\\.link)(:\\d+)?([\\/?#]|$)|^https?:\\/\\/([a-z0-9-]+\\.)*(whatsapp\\.com)(:\\d+)?([\\/?#]|$)|^whatsapp(-business)?:|^intent:\\/\\/.*com\\.whatsapp"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"fa-envelope\" i],[class*=\"icon-envelope\" i],[class*=\"icon-mail\" i],[class*=\"icon-email\" i],[class*=\"mail-icon\" i],[class*=\"email-icon\" i],[class*=\"bi-envelope\" i],[class*=\"ti-email\" i],[class*=\"envelope-icon\" i],[data-href^=\"mailto:\" i],[data-url^=\"mailto:\" i],[data-link^=\"mailto:\" i],[onclick*=\"mailto:\" i]):not(form *)"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "202",
+                "name": "Click Elemento (non link) - Chiamate - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^mailto:|^(tel|callto|sip|sips|facetime|facetime-audio):|^https?:\\/\\/([a-z0-9-]+\\.)*(wa\\.me|wa\\.link)(:\\d+)?([\\/?#]|$)|^https?:\\/\\/([a-z0-9-]+\\.)*(whatsapp\\.com)(:\\d+)?([\\/?#]|$)|^whatsapp(-business)?:|^intent:\\/\\/.*com\\.whatsapp"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"fa-phone\" i],[class*=\"icon-phone\" i],[class*=\"phone-icon\" i],[class*=\"icon-call\" i],[class*=\"call-icon\" i],[class*=\"bi-telephone\" i],[class*=\"telephone-icon\" i],[data-href^=\"tel:\" i],[data-url^=\"tel:\" i],[data-link^=\"tel:\" i],[onclick*=\"tel:\" i]):not(form *)"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "203",
+                "name": "Click Elemento (non link) - WhatsApp - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^mailto:|^(tel|callto|sip|sips|facetime|facetime-audio):|^https?:\\/\\/([a-z0-9-]+\\.)*(wa\\.me|wa\\.link)(:\\d+)?([\\/?#]|$)|^https?:\\/\\/([a-z0-9-]+\\.)*(whatsapp\\.com)(:\\d+)?([\\/?#]|$)|^whatsapp(-business)?:|^intent:\\/\\/.*com\\.whatsapp"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"whatsapp\" i],[id*=\"whatsapp\" i],[aria-label*=\"whatsapp\" i],[title*=\"whatsapp\" i],[alt*=\"whatsapp\" i],[data-social*=\"whatsapp\" i],[data-network*=\"whatsapp\" i],[data-platform*=\"whatsapp\" i],[data-icon*=\"whatsapp\" i],[data-href*=\"whatsapp\" i],[data-url*=\"whatsapp\" i],[data-link*=\"whatsapp\" i],[onclick*=\"whatsapp\" i],[data-href*=\"//wa.me/\" i],[data-url*=\"//wa.me/\" i],[data-link*=\"//wa.me/\" i],[onclick*=\"//wa.me/\" i],[data-href*=\"//wa.link/\" i],[data-url*=\"//wa.link/\" i],[data-link*=\"//wa.link/\" i],[onclick*=\"//wa.link/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "204",
+                "name": "Evento alternativo (tasto centrale / copia / widget) - Mail - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_contact_alt_mail"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "205",
+                "name": "Evento alternativo (tasto centrale / copia / widget) - Chiamate - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_contact_alt_tel"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "206",
+                "name": "Evento alternativo (tasto centrale / copia / widget) - WhatsApp - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_contact_alt_wa"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "120",
+                "name": "DOM Ready - Tutte le pagine - EasyTag",
+                "type": "DOM_READY",
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "parentFolderId": "90"
+            }
+        ],
+        "variable": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "variableId": "56",
+                "name": "ID Conversione - EasyTag",
+                "type": "c",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "value",
+                        "value": "0000000000"
+                    }
+                ],
+                "parentFolderId": "21",
+                "formatValue": {}
+            }
+        ],
+        "folder": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "folderId": "21",
+                "name": "Configurazione"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "folderId": "30",
+                "name": "Contatti ITA"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "folderId": "90",
+                "name": "Copertura estesa"
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "EVENT",
+                "name": "Event"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_URL",
+                "name": "Click URL"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_ELEMENT",
+                "name": "Click Element"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_CLASSES",
+                "name": "Click Classes"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_ID",
+                "name": "Click ID"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_TARGET",
+                "name": "Click Target"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_TEXT",
+                "name": "Click Text"
+            }
+        ]
+    }
+}
