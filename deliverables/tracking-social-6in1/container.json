@@ -1,1 +1,1495 @@
-{"exportFormatVersion":2,"exportTime":"2023-11-26 12:21:33","containerVersion":{"path":"accounts/6197294418/containers/171078009/versions/8","accountId":"6197294418","containerId":"171078009","containerVersionId":"8","name":"Tag IG Upate","description":"Erorre nella configurazione della variabile nel tag di Instagram, trovata in fase di esportazione","container":{"path":"accounts/6197294418/containers/171078009","accountId":"6197294418","containerId":"171078009","name":"Universale EasyTAG","publicId":"GTM-MC6BB25L","usageContext":["WEB"],"fingerprint":"1700073300831","tagManagerUrl":"https://tagmanager.google.com/#/container/accounts/6197294418/containers/171078009/workspaces?apiLink=container","features":{"supportUserPermissions":true,"supportEnvironments":true,"supportWorkspaces":true,"supportGtagConfigs":false,"supportBuiltInVariables":true,"supportClients":false,"supportFolders":true,"supportTags":true,"supportTemplates":true,"supportTriggers":true,"supportVariables":true,"supportVersions":true,"supportZones":true,"supportTransformations":false},"tagIds":["GTM-MC6BB25L"]},"tag":[{"accountId":"6197294418","containerId":"171078009","tagId":"10","name":"Tag X/Twitter - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1701000038272","firingTriggerId":["9","4"],"parentFolderId":"3","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"14","name":"Tag LinkedIn - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1700999220353","firingTriggerId":["13"],"parentFolderId":"3","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"28","name":"Tag Instagram - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1701001089918","firingTriggerId":["27"],"parentFolderId":"3","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"37","name":"Tag Telegram - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1700999232317","firingTriggerId":["11"],"parentFolderId":"3","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"38","name":"Linker Conversioni - EasyTag","type":"gclidw","parameter":[{"type":"BOOLEAN","key":"enableCrossDomain","value":"false"},{"type":"BOOLEAN","key":"enableUrlPassthrough","value":"true"},{"type":"BOOLEAN","key":"enableCookieOverrides","value":"false"}],"fingerprint":"1700999039481","firingTriggerId":["2147479553"],"parentFolderId":"21","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"44","name":"Tag Facebook - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1700999195068","firingTriggerId":["22"],"parentFolderId":"3","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}},{"accountId":"6197294418","containerId":"171078009","tagId":"50","name":"Tag YouTube - EasyTag","type":"awct","parameter":[{"type":"BOOLEAN","key":"enableNewCustomerReporting","value":"false"},{"type":"BOOLEAN","key":"enableConversionLinker","value":"true"},{"type":"BOOLEAN","key":"enableProductReporting","value":"false"},{"type":"BOOLEAN","key":"enableEnhancedConversion","value":"false"},{"type":"TEMPLATE","key":"conversionCookiePrefix","value":"_gcl"},{"type":"BOOLEAN","key":"enableShippingData","value":"false"},{"type":"TEMPLATE","key":"conversionId","value":"{{ID Conversione - EasyTag}}"},{"type":"TEMPLATE","key":"conversionLabel","value":"ETICHETTA_QUI"},{"type":"BOOLEAN","key":"rdp","value":"false"}],"fingerprint":"1700999274062","firingTriggerId":["34"],"parentFolderId":"3","tagFiringOption":"ONCE_PER_EVENT","monitoringMetadata":{"type":"MAP"},"consentSettings":{"consentStatus":"NOT_SET"}}],"trigger":[{"accountId":"6197294418","containerId":"171078009","triggerId":"4","name":"Click Solo link - Twitter - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"twitter"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700339050841","parentFolderId":"3"},{"accountId":"6197294418","containerId":"171078009","triggerId":"9","name":"Click Solo link - X - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"x.com"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338917218","parentFolderId":"3"},{"accountId":"6197294418","containerId":"171078009","triggerId":"11","name":"Click Solo link - Telegram - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"t.me"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338879003","parentFolderId":"3"},{"accountId":"6197294418","containerId":"171078009","triggerId":"13","name":"Click Solo link - LinkedIn - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"linkedin"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338828040","parentFolderId":"3"},{"accountId":"6197294418","containerId":"171078009","triggerId":"22","name":"Click Solo link - Facebook - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"facebook"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338822742","parentFolderId":"3"},{"accountId":"6197294418","containerId":"171078009","triggerId":"27","name":"Click Solo link - Instagram - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"instagram"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338832862","parentFolderId":"3"},{"accountId":"6197294418","containerId":"171078009","triggerId":"34","name":"Click Solo link - YouTube - EasyTag","type":"LINK_CLICK","filter":[{"type":"CONTAINS","parameter":[{"type":"TEMPLATE","key":"arg0","value":"{{Click URL}}"},{"type":"TEMPLATE","key":"arg1","value":"youtube"}]}],"waitForTags":{"type":"BOOLEAN","value":"false"},"checkValidation":{"type":"BOOLEAN","value":"false"},"waitForTagsTimeout":{"type":"TEMPLATE","value":"2000"},"uniqueTriggerId":{"type":"TEMPLATE"},"fingerprint":"1700338923257","parentFolderId":"3"}],"variable":[{"accountId":"6197294418","containerId":"171078009","variableId":"56","name":"ID Conversione - EasyTag","type":"c","parameter":[{"type":"TEMPLATE","key":"value","value":"0000000000"}],"fingerprint":"1700999946234","parentFolderId":"21","formatValue":{}}],"folder":[{"accountId":"6197294418","containerId":"171078009","folderId":"3","name":"Social ITA","fingerprint":"1700073652659"},{"accountId":"6197294418","containerId":"171078009","folderId":"21","name":"Configurazione","fingerprint":"1700998893212"}],"builtInVariable":[{"accountId":"6197294418","containerId":"171078009","type":"PAGE_URL","name":"Page URL"},{"accountId":"6197294418","containerId":"171078009","type":"PAGE_HOSTNAME","name":"Page Hostname"},{"accountId":"6197294418","containerId":"171078009","type":"PAGE_PATH","name":"Page Path"},{"accountId":"6197294418","containerId":"171078009","type":"REFERRER","name":"Referrer"},{"accountId":"6197294418","containerId":"171078009","type":"EVENT","name":"Event"},{"accountId":"6197294418","containerId":"171078009","type":"CLICK_URL","name":"Click URL"}],"fingerprint":"1701001121141","tagManagerUrl":"https://tagmanager.google.com/#/versions/accounts/6197294418/containers/171078009/versions/8?apiLink=version"}}
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-11-30 12:00:00",
+    "containerVersion": {
+        "path": "accounts/6197294418/containers/171078009/versions/9",
+        "accountId": "6197294418",
+        "containerId": "171078009",
+        "containerVersionId": "9",
+        "name": "Social 6in1 v2 - regex ancorate, share inclusi, copertura estesa",
+        "description": "Trigger Link Click con regex ancorata sul dominio (niente falsi positivi su link interni, wix.com ecc.), domini alternativi e deep link, pulsanti condividi conteggiati, waitForTags attivo, fallback per elementi non-link, click in iframe e click centrale. ID e etichette conversione restano placeholder.",
+        "container": {
+            "path": "accounts/6197294418/containers/171078009",
+            "accountId": "6197294418",
+            "containerId": "171078009",
+            "name": "Universale EasyTAG",
+            "publicId": "GTM-MC6BB25L",
+            "usageContext": [
+                "WEB"
+            ],
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6197294418/containers/171078009/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-MC6BB25L"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "10",
+                "name": "Tag X/Twitter - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "4",
+                    "9",
+                    "101",
+                    "107"
+                ],
+                "parentFolderId": "3",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "14",
+                "name": "Tag LinkedIn - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "13",
+                    "102",
+                    "108"
+                ],
+                "parentFolderId": "3",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "28",
+                "name": "Tag Instagram - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "27",
+                    "103",
+                    "109"
+                ],
+                "parentFolderId": "3",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "37",
+                "name": "Tag Telegram - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "11",
+                    "104",
+                    "110"
+                ],
+                "parentFolderId": "3",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "38",
+                "name": "Linker Conversioni - EasyTag",
+                "type": "gclidw",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableCrossDomain",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableUrlPassthrough",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableCookieOverrides",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "2147479553"
+                ],
+                "parentFolderId": "21",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "44",
+                "name": "Tag Facebook - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "22",
+                    "105",
+                    "111"
+                ],
+                "parentFolderId": "3",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "50",
+                "name": "Tag YouTube - EasyTag",
+                "type": "awct",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableNewCustomerReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableConversionLinker",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableProductReporting",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableEnhancedConversion",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionCookiePrefix",
+                        "value": "_gcl"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableShippingData",
+                        "value": "false"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionId",
+                        "value": "{{ID Conversione - EasyTag}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "conversionLabel",
+                        "value": "ETICHETTA_QUI"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "rdp",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "34",
+                    "106",
+                    "112"
+                ],
+                "parentFolderId": "3",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "tagId": "121",
+                "name": "Listener Iframe e Tasto Centrale Social - EasyTag",
+                "type": "html",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "html",
+                        "value": "<script>\n(function () {\n  if (window.__easytagSocialAlt) { return; }\n  window.__easytagSocialAlt = true;\n  var NETS = [\n    {n:'x',re:/(^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co)(:\\d+)?([\\/?#]|$)|^(twitter):)|(^https?:\\/\\/([a-z0-9-]+\\.)*(x\\.com)(:\\d+)?([\\/?#]|$))/i},\n    {n:'telegram',re:/^https?:\\/\\/([a-z0-9-]+\\.)*(t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org)(:\\d+)?([\\/?#]|$)|^(tg):/i},\n    {n:'linkedin',re:/^https?:\\/\\/([a-z0-9-]+\\.)*(linkedin\\.com|lnkd\\.in)(:\\d+)?([\\/?#]|$)|^(linkedin):/i},\n    {n:'facebook',re:/^https?:\\/\\/([a-z0-9-]+\\.)*(facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com)(:\\d+)?([\\/?#]|$)|^(fb|fb-messenger):/i},\n    {n:'instagram',re:/^https?:\\/\\/([a-z0-9-]+\\.)*(instagram\\.com|instagr\\.am|ig\\.me)(:\\d+)?([\\/?#]|$)|^(instagram):/i},\n    {n:'youtube',re:/^https?:\\/\\/([a-z0-9-]+\\.)*(youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(vnd\\.youtube|youtube):/i}\n  ];\n  var YT_SUB = /^https?:\\/\\/([a-z0-9-]+\\.)*youtube\\.com\\/subscribe_embed/i;\n  window.dataLayer = window.dataLayer || [];\n  function netOf(url, isIframe) {\n    if (!url) { return null; }\n    for (var i = 0; i < NETS.length; i++) {\n      if (NETS[i].re.test(url)) {\n        // nelle iframe YouTube conta solo il widget Iscriviti, non il play dei video\n        if (isIframe && NETS[i].n === 'youtube' && !YT_SUB.test(url)) { return null; }\n        return NETS[i].n;\n      }\n    }\n    return null;\n  }\n  function push(n, how, url) {\n    window.dataLayer.push({ event: 'easytag_social_alt_' + n, easytag_social_how: how, easytag_social_url: url });\n  }\n  // 1) click centrale del mouse su link social (il normale click e' gia' gestito dai trigger Link Click)\n  document.addEventListener('auxclick', function (e) {\n    if (e.button !== 1) { return; }\n    var el = e.target;\n    while (el && el.nodeType === 1 && el.tagName !== 'A') { el = el.parentNode; }\n    if (!el || el.nodeType !== 1 || !el.href) { return; }\n    var n = netOf(el.href, false);\n    if (n) { push(n, 'auxclick', el.href); }\n  }, true);\n  // 2) click dentro iframe social (widget, feed, plugin): rilevato via blur della finestra\n  var hovered = null;\n  function bind(f) {\n    if (f.__etBound) { return; }\n    var src = f.src || f.getAttribute('data-src') || f.getAttribute('data-lazy-src') || '';\n    var n = netOf(src, true);\n    if (!n) { return; }\n    f.__etBound = true;\n    f.addEventListener('mouseenter', function () { hovered = { el: f, n: n, src: src }; });\n    f.addEventListener('mouseleave', function () { if (hovered && hovered.el === f) { hovered = null; } });\n  }\n  function scan() {\n    var l = document.getElementsByTagName('iframe');\n    for (var i = 0; i < l.length; i++) { bind(l[i]); }\n  }\n  scan();\n  if (window.MutationObserver) {\n    new MutationObserver(scan).observe(document.documentElement,\n      { childList: true, subtree: true, attributes: true, attributeFilter: ['src', 'data-src', 'data-lazy-src'] });\n  }\n  window.addEventListener('blur', function () {\n    setTimeout(function () {\n      if (hovered && document.activeElement === hovered.el) {\n        push(hovered.n, 'iframe', hovered.src);\n        window.focus();\n      }\n    }, 0);\n  });\n})();\n</script>"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "supportDocumentWrite",
+                        "value": "false"
+                    }
+                ],
+                "firingTriggerId": [
+                    "120"
+                ],
+                "parentFolderId": "90",
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            }
+        ],
+        "trigger": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "4",
+                "name": "Click Solo link - Twitter - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co)(:\\d+)?([\\/?#]|$)|^(twitter):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "9",
+                "name": "Click Solo link - X - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(x\\.com)(:\\d+)?([\\/?#]|$)"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "11",
+                "name": "Click Solo link - Telegram - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org)(:\\d+)?([\\/?#]|$)|^(tg):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "13",
+                "name": "Click Solo link - LinkedIn - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(linkedin\\.com|lnkd\\.in)(:\\d+)?([\\/?#]|$)|^(linkedin):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "22",
+                "name": "Click Solo link - Facebook - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com)(:\\d+)?([\\/?#]|$)|^(fb|fb-messenger):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "27",
+                "name": "Click Solo link - Instagram - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(instagram\\.com|instagr\\.am|ig\\.me)(:\\d+)?([\\/?#]|$)|^(instagram):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "34",
+                "name": "Click Solo link - YouTube - EasyTag",
+                "type": "LINK_CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "true"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "3"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "101",
+                "name": "Click Elemento (non link) - X/Twitter - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co|x\\.com|t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org|linkedin\\.com|lnkd\\.in|facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com|instagram\\.com|instagr\\.am|ig\\.me|youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(twitter|tg|linkedin|fb|fb-messenger|instagram|vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"twitter\" i],[id*=\"twitter\" i],[aria-label*=\"twitter\" i],[title*=\"twitter\" i],[alt*=\"twitter\" i],[data-social*=\"twitter\" i],[data-network*=\"twitter\" i],[data-platform*=\"twitter\" i],[data-icon*=\"twitter\" i],[data-href*=\"twitter\" i],[data-url*=\"twitter\" i],[data-link*=\"twitter\" i],[onclick*=\"twitter\" i],[aria-label=\"X\" i],[title=\"X\" i],[data-href*=\"//x.com/\" i],[data-url*=\"//x.com/\" i],[data-link*=\"//x.com/\" i],[onclick*=\"//x.com/\" i],[data-href*=\"//www.x.com/\" i],[data-url*=\"//www.x.com/\" i],[data-link*=\"//www.x.com/\" i],[onclick*=\"//www.x.com/\" i],[data-href*=\"//t.co/\" i],[data-url*=\"//t.co/\" i],[data-link*=\"//t.co/\" i],[onclick*=\"//t.co/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "102",
+                "name": "Click Elemento (non link) - LinkedIn - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co|x\\.com|t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org|linkedin\\.com|lnkd\\.in|facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com|instagram\\.com|instagr\\.am|ig\\.me|youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(twitter|tg|linkedin|fb|fb-messenger|instagram|vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"linkedin\" i],[id*=\"linkedin\" i],[aria-label*=\"linkedin\" i],[title*=\"linkedin\" i],[alt*=\"linkedin\" i],[data-social*=\"linkedin\" i],[data-network*=\"linkedin\" i],[data-platform*=\"linkedin\" i],[data-icon*=\"linkedin\" i],[data-href*=\"linkedin\" i],[data-url*=\"linkedin\" i],[data-link*=\"linkedin\" i],[onclick*=\"linkedin\" i],[data-href*=\"//lnkd.in/\" i],[data-url*=\"//lnkd.in/\" i],[data-link*=\"//lnkd.in/\" i],[onclick*=\"//lnkd.in/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "103",
+                "name": "Click Elemento (non link) - Instagram - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co|x\\.com|t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org|linkedin\\.com|lnkd\\.in|facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com|instagram\\.com|instagr\\.am|ig\\.me|youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(twitter|tg|linkedin|fb|fb-messenger|instagram|vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"instagram\" i],[id*=\"instagram\" i],[aria-label*=\"instagram\" i],[title*=\"instagram\" i],[alt*=\"instagram\" i],[data-social*=\"instagram\" i],[data-network*=\"instagram\" i],[data-platform*=\"instagram\" i],[data-icon*=\"instagram\" i],[data-href*=\"instagram\" i],[data-url*=\"instagram\" i],[data-link*=\"instagram\" i],[onclick*=\"instagram\" i],[data-href*=\"//instagr.am/\" i],[data-url*=\"//instagr.am/\" i],[data-link*=\"//instagr.am/\" i],[onclick*=\"//instagr.am/\" i],[data-href*=\"//ig.me/\" i],[data-url*=\"//ig.me/\" i],[data-link*=\"//ig.me/\" i],[onclick*=\"//ig.me/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "104",
+                "name": "Click Elemento (non link) - Telegram - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co|x\\.com|t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org|linkedin\\.com|lnkd\\.in|facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com|instagram\\.com|instagr\\.am|ig\\.me|youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(twitter|tg|linkedin|fb|fb-messenger|instagram|vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"telegram\" i],[id*=\"telegram\" i],[aria-label*=\"telegram\" i],[title*=\"telegram\" i],[alt*=\"telegram\" i],[data-social*=\"telegram\" i],[data-network*=\"telegram\" i],[data-platform*=\"telegram\" i],[data-icon*=\"telegram\" i],[data-href*=\"telegram\" i],[data-url*=\"telegram\" i],[data-link*=\"telegram\" i],[onclick*=\"telegram\" i],[data-href*=\"//t.me/\" i],[data-url*=\"//t.me/\" i],[data-link*=\"//t.me/\" i],[onclick*=\"//t.me/\" i],[data-href*=\"//telegram.me/\" i],[data-url*=\"//telegram.me/\" i],[data-link*=\"//telegram.me/\" i],[onclick*=\"//telegram.me/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "105",
+                "name": "Click Elemento (non link) - Facebook - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co|x\\.com|t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org|linkedin\\.com|lnkd\\.in|facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com|instagram\\.com|instagr\\.am|ig\\.me|youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(twitter|tg|linkedin|fb|fb-messenger|instagram|vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"facebook\" i],[id*=\"facebook\" i],[aria-label*=\"facebook\" i],[title*=\"facebook\" i],[alt*=\"facebook\" i],[data-social*=\"facebook\" i],[data-network*=\"facebook\" i],[data-platform*=\"facebook\" i],[data-icon*=\"facebook\" i],[data-href*=\"facebook\" i],[data-url*=\"facebook\" i],[data-link*=\"facebook\" i],[onclick*=\"facebook\" i],[data-href*=\"//fb.me/\" i],[data-url*=\"//fb.me/\" i],[data-link*=\"//fb.me/\" i],[onclick*=\"//fb.me/\" i],[data-href*=\"//fb.com/\" i],[data-url*=\"//fb.com/\" i],[data-link*=\"//fb.com/\" i],[onclick*=\"//fb.com/\" i],[data-href*=\"//www.fb.com/\" i],[data-url*=\"//www.fb.com/\" i],[data-link*=\"//www.fb.com/\" i],[onclick*=\"//www.fb.com/\" i],[data-href*=\"//m.me/\" i],[data-url*=\"//m.me/\" i],[data-link*=\"//m.me/\" i],[onclick*=\"//m.me/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "106",
+                "name": "Click Elemento (non link) - YouTube - EasyTag",
+                "type": "CLICK",
+                "filter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "BOOLEAN",
+                                "key": "negate",
+                                "value": "true"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click URL}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^https?:\\/\\/([a-z0-9-]+\\.)*(twitter\\.com|t\\.co|x\\.com|t\\.me|telegram\\.me|telegram\\.dog|telegram\\.org|linkedin\\.com|lnkd\\.in|facebook\\.com|fb\\.com|fb\\.me|fb\\.watch|m\\.me|messenger\\.com|instagram\\.com|instagr\\.am|ig\\.me|youtube\\.com|youtu\\.be|youtube-nocookie\\.com)(:\\d+)?([\\/?#]|$)|^(twitter|tg|linkedin|fb|fb-messenger|instagram|vnd\\.youtube|youtube):"
+                            },
+                            {
+                                "type": "BOOLEAN",
+                                "key": "ignore_case",
+                                "value": "true"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "CSS_SELECTOR",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{Click Element}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": ":is(button,[role=\"button\"],[onclick],[data-href],[data-url],[data-link],i,svg,img,span,a[href=\"#\"],a[href=\"\"],a:not([href]),a[href^=\"javascript:\" i]):is([class*=\"youtube\" i],[id*=\"youtube\" i],[aria-label*=\"youtube\" i],[title*=\"youtube\" i],[alt*=\"youtube\" i],[data-social*=\"youtube\" i],[data-network*=\"youtube\" i],[data-platform*=\"youtube\" i],[data-icon*=\"youtube\" i],[data-href*=\"youtube\" i],[data-url*=\"youtube\" i],[data-link*=\"youtube\" i],[onclick*=\"youtube\" i],[data-href*=\"//youtu.be/\" i],[data-url*=\"//youtu.be/\" i],[data-link*=\"//youtu.be/\" i],[onclick*=\"//youtu.be/\" i])"
+                            }
+                        ]
+                    }
+                ],
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "uniqueTriggerId": {
+                    "type": "TEMPLATE"
+                },
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "107",
+                "name": "Evento alternativo (iframe / tasto centrale) - X/Twitter - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_social_alt_x"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "108",
+                "name": "Evento alternativo (iframe / tasto centrale) - LinkedIn - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_social_alt_linkedin"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "109",
+                "name": "Evento alternativo (iframe / tasto centrale) - Instagram - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_social_alt_instagram"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "110",
+                "name": "Evento alternativo (iframe / tasto centrale) - Telegram - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_social_alt_telegram"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "111",
+                "name": "Evento alternativo (iframe / tasto centrale) - Facebook - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_social_alt_facebook"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "112",
+                "name": "Evento alternativo (iframe / tasto centrale) - YouTube - EasyTag",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "EQUALS",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "easytag_social_alt_youtube"
+                            }
+                        ]
+                    }
+                ],
+                "parentFolderId": "90"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "triggerId": "120",
+                "name": "DOM Ready - Tutte le pagine - EasyTag",
+                "type": "DOM_READY",
+                "waitForTags": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "checkValidation": {
+                    "type": "BOOLEAN",
+                    "value": "false"
+                },
+                "waitForTagsTimeout": {
+                    "type": "TEMPLATE",
+                    "value": "2000"
+                },
+                "parentFolderId": "90"
+            }
+        ],
+        "variable": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "variableId": "56",
+                "name": "ID Conversione - EasyTag",
+                "type": "c",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "value",
+                        "value": "0000000000"
+                    }
+                ],
+                "parentFolderId": "21",
+                "formatValue": {}
+            }
+        ],
+        "folder": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "folderId": "3",
+                "name": "Social ITA"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "folderId": "21",
+                "name": "Configurazione"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "folderId": "90",
+                "name": "Copertura estesa"
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "EVENT",
+                "name": "Event"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_URL",
+                "name": "Click URL"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_ELEMENT",
+                "name": "Click Element"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_CLASSES",
+                "name": "Click Classes"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_ID",
+                "name": "Click ID"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_TARGET",
+                "name": "Click Target"
+            },
+            {
+                "accountId": "6197294418",
+                "containerId": "171078009",
+                "type": "CLICK_TEXT",
+                "name": "Click Text"
+            }
+        ]
+    }
+}
