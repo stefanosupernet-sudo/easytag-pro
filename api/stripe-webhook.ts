@@ -19,6 +19,9 @@ const BASE =
 const FROM = process.env.FROM_EMAIL || 'consegne@easytag.pro';
 const BCC = 'info@easytag.pro';
 
+/** English purchases of these folders receive en/container.json (LABEL_HERE). */
+const EN_CONTAINER = new Set(['tracking-social-6in1', 'contatti-3in1']);
+
 /** price ID → consegna (allineato a automation/product-map.json) */
 const MAP: Record<
   string,
@@ -130,10 +133,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
     const english = (session.success_url || '').includes('/en/');
     const guideFile = english ? 'instructions.html' : 'istruzioni.html';
+    const jsonFile =
+      english && product?.type === 'container' && EN_CONTAINER.has(product.folder)
+        ? 'en/container.json'
+        : 'container.json';
     const hello = english ? `Hi ${name},` : `Ciao ${name},`;
 
     if (product?.type === 'container') {
-      const linkC = `${BASE}/${product.folder}/container.json`;
+      const linkC = `${BASE}/${product.folder}/${jsonFile}`;
       const linkI = `${BASE}/${product.folder}/${guideFile}`;
       const title = english ? product.enName : product.name;
       subject = english
