@@ -4,6 +4,18 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "easytag-pro.vercel.app" }],
+      "destination": "https://www.easytag.pro/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "easytag-pro.vercel.app" }],
+      "destination": "https://www.easytag.pro/:path*",
+      "permanent": true
+    },
+    {
       "source": "/en/chi-siamo",
       "destination": "/en/about",
       "permanent": true
