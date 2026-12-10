@@ -68,7 +68,9 @@
     "price_1UetjLFM9Kfnnbcxk7dYXWiN": {
       "slug": "tag-email",
       "name": "TAG Email",
-      "type": "manual",
+      "type": "container",
+      "folder": "tag-email",
+      "files": ["container.json", "istruzioni.html"],
       "price_eur": 150,
       "product_id": "prod_VgGFpxVZisQ0KI",
       "payment_link": "https://buy.stripe.com/dRmbJ1djxbif7t53DX0RG06",
@@ -77,7 +79,9 @@
     "price_1UetjMFM9KfnnbcxGhsHFhqf": {
       "slug": "tag-facebook",
       "name": "TAG Facebook",
-      "type": "manual",
+      "type": "container",
+      "folder": "tag-facebook",
+      "files": ["container.json", "istruzioni.html"],
       "price_eur": 150,
       "product_id": "prod_VgGFAhdHs87qHb",
       "payment_link": "https://buy.stripe.com/9B69ATbbpbifbJlb6p0RG07",
@@ -86,7 +90,9 @@
     "price_1UetjNFM9KfnnbcxwTdNAD7y": {
       "slug": "tag-instagram",
       "name": "TAG Instagram",
-      "type": "manual",
+      "type": "container",
+      "folder": "tag-instagram",
+      "files": ["container.json", "istruzioni.html"],
       "price_eur": 150,
       "product_id": "prod_VgGF1Jdu7kzLbN",
       "payment_link": "https://buy.stripe.com/3cI4gzenBcmjcNp8Yh0RG08",
@@ -95,7 +101,9 @@
     "price_1UetjOFM9KfnnbcxWF88n4u4": {
       "slug": "tag-linkedin",
       "name": "TAG LinkedIn",
-      "type": "manual",
+      "type": "container",
+      "folder": "tag-linkedin",
+      "files": ["container.json", "istruzioni.html"],
       "price_eur": 150,
       "product_id": "prod_VgGFmtyYQQ8KQi",
       "payment_link": "https://buy.stripe.com/5kQ9AT7ZdeurdRtfmF0RG09",

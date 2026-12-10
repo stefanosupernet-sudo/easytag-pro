@@ -7,17 +7,36 @@ Questa cartella contiene i file che vengono consegnati automaticamente ai client
 ```
 deliverables/
 ├── tracking-click-telefono/
-│   ├── container.json          ✅ CARICATO (Tag Chiamate)
+│   ├── container.json          ✅ Tag Chiamate
 │   └── istruzioni.html
 ├── tracking-social-6in1/
-│   ├── container.json          ✅ CARICATO (Pacchetto Social 6in1)
+│   ├── container.json          ✅ sei conversioni Ads
+│   ├── en/container.json       ✅ LABEL_HERE
 │   └── istruzioni.html
 ├── contatti-3in1/
-│   └── container.json          ✅ CARICATO (Telefono + Email + WhatsApp)
+│   ├── container.json          ✅ telefono, email, WhatsApp
+│   ├── en/container.json       ✅ LABEL_HERE
+│   └── istruzioni.html
+├── tag-email/
+│   ├── container.json          ✅ Tag Mail
+│   ├── en/container.json       ✅ LABEL_HERE
+│   └── istruzioni.html
+├── tag-facebook/
+│   ├── container.json          ✅ Tag Facebook
+│   ├── en/container.json       ✅ LABEL_HERE
+│   └── istruzioni.html
+├── tag-instagram/
+│   ├── container.json          ✅ Tag Instagram
+│   ├── en/container.json       ✅ LABEL_HERE
+│   └── istruzioni.html
+├── tag-linkedin/
+│   ├── container.json          ✅ Tag LinkedIn
+│   ├── en/container.json       ✅ LABEL_HERE
+│   └── istruzioni.html
 ├── tracker-ecommerce/
-│   └── istruzioni.html         ⏳ container.json mancante
+│   └── istruzioni.html         ⏳ container.json mancante (preventivo)
 ├── dynamic-remarketing/
-│   └── istruzioni.html         ⏳ container.json mancante
+│   └── istruzioni.html         ⏳ container.json mancante (preventivo)
 └── README.md
 ```
 
@@ -27,7 +46,11 @@ deliverables/
 |----------|----------|--------|------------|
 | `tracking-click-telefono` | Tracking Click sul Numero di Telefono con GTM | €150 | ✅ Pronto |
 | `tracking-social-6in1` | Tracking Unificato Icone Social (6-in-1) | €450 | ✅ Pronto |
-| `contatti-3in1` | Pacchetto Contatti 3in1 (Tel + Mail + WhatsApp) | da definire | ✅ Pronto |
+| `contatti-3in1` | Pacchetto Contatti 3in1 (Tel + Mail + WhatsApp) | €350 | ✅ Pronto |
+| `tag-email` | TAG Email | €150 | ✅ Pronto, IT e EN |
+| `tag-facebook` | TAG Facebook | €150 | ✅ Pronto, IT e EN |
+| `tag-instagram` | TAG Instagram | €150 | ✅ Pronto, IT e EN |
+| `tag-linkedin` | TAG LinkedIn | €150 | ✅ Pronto, IT e EN |
 | `tracker-ecommerce` | Tracker Completo Conversioni E-commerce | €800 | ⏳ Da esportare |
 | `dynamic-remarketing` | Dynamic Remarketing completo via GTM | €400 | ⏳ Da esportare |
 
@@ -41,7 +64,7 @@ In tutti i container è presente la variabile:
 
 Il cliente deve sostituirla con il proprio Conversion ID di Google Ads.
 
-Anche le **Conversion Label** sono impostate su `ETICHETTA_QUI` e vanno aggiornate.
+Anche le **Conversion Label** sono impostate su `ETICHETTA_QUI` nel file italiano e su `LABEL_HERE` in `en/container.json`. Vanno aggiornate.
 
 ## Note importanti
 

@@ -133,8 +133,8 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
       <ul>
         <li><strong>Tag.</strong> <code>Tag Mail - EasyTag</code>. Type <code>awct</code>, the native Google Ads conversion.</li>
         <li><strong>Linker.</strong> <code>Linker Conversioni - EasyTag</code>, type <code>gclidw</code>, on all pages, so the click stays tied to the ad click.</li>
-        <li><strong>Variable.</strong> <code>ID Conversione - EasyTag</code>. You paste your conversion ID and label. In the English file the placeholder is <code>LABEL_HERE</code>.</li>
-        <li><strong>Trigger.</strong> A click on a link whose <code>href</code> starts with <code>mailto:</code>.</li>
+        <li><strong>Variable.</strong> <code>ID Conversione - EasyTag</code>. Replace <code>0000000000</code> with the Google Ads ID, without the AW- prefix. The label is on the tag, not in the variable: <code>LABEL_HERE</code> in the English file, <code>ETICHETTA_QUI</code> in the Italian one.</li>
+        <li><strong>Trigger.</strong> <code>Click Solo link - Mail - EasyTag</code>. It fires when Click URL contains <code>mailto:</code>.</li>
       </ul>
       <p>This container has no GA4 event tag. If you also need Analytics, add it separately or with <a href="/en/shop/support-5-hours">support hours</a>.</p>
       <h2>What is not covered</h2>
@@ -158,7 +158,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
       <h3>When is another product a better fit?</h3>
       <p>Phone, email and WhatsApp together, including non-standard clicks, are in <a href="/en/shop/contact-links">Contacts 3-in-1</a>.</p>
     </div>
-    <div class="guide-box"><h2>Where it's explained</h2><p>The same conversion pattern as the <a href="/en/google-ads">Google Ads native tag</a> guide, with a related event in <a href="/en/google-analytics-4">GA4</a>.</p><p><a href="/deliverables/tag-email/instructions">Installation manual</a></p></div>
+    <div class="guide-box"><h2>Where it's explained</h2><p>The conversion is the one in the <a href="/en/google-ads">Google Ads native tag</a> guide. This file does not add a GA4 event.</p><p><a href="/deliverables/tag-email/instructions">Installation manual</a></p></div>
     <div class="cta-box">
       <p style="margin-bottom:16px;font-size:16px;">Ready to track email clicks?</p>
       <a href="https://buy.stripe.com/bJe4gz93h0DBcNpgqJ0RG0g" class="btn btn-primary">Buy now – €150</a>

@@ -20,7 +20,14 @@ const FROM = process.env.FROM_EMAIL || 'consegne@easytag.pro';
 const BCC = 'info@easytag.pro';
 
 /** English purchases of these folders receive en/container.json (LABEL_HERE). */
-const EN_CONTAINER = new Set(['tracking-social-6in1', 'contatti-3in1']);
+const EN_CONTAINER = new Set([
+  'tracking-social-6in1',
+  'contatti-3in1',
+  'tag-email',
+  'tag-facebook',
+  'tag-instagram',
+  'tag-linkedin',
+]);
 
 /** price ID → consegna (allineato a automation/product-map.json) */
 const MAP: Record<
@@ -63,25 +70,25 @@ const MAP: Record<
     hours: 20,
   },
   price_1UetjLFM9Kfnnbcxk7dYXWiN: {
-    type: 'manual',
+    type: 'container',
     name: 'TAG Email',
     enName: 'Email tag',
     folder: 'tag-email',
   },
   price_1UetjMFM9KfnnbcxGhsHFhqf: {
-    type: 'manual',
+    type: 'container',
     name: 'TAG Facebook',
     enName: 'Facebook tag',
     folder: 'tag-facebook',
   },
   price_1UetjNFM9KfnnbcxwTdNAD7y: {
-    type: 'manual',
+    type: 'container',
     name: 'TAG Instagram',
     enName: 'Instagram tag',
     folder: 'tag-instagram',
   },
   price_1UetjOFM9KfnnbcxWF88n4u4: {
-    type: 'manual',
+    type: 'container',
     name: 'TAG LinkedIn',
     enName: 'LinkedIn tag',
     folder: 'tag-linkedin',
