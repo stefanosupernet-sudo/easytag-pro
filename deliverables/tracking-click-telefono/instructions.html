@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="robots" content="noindex, follow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Manual — Phone click tracking | Easy Tag</title>
+  <title>Manual — Phone click tracking | EasyTag Pro</title>
   <style>
     :root {
       --ink: #1c1917;
@@ -264,12 +264,12 @@
 <body>
   <article class="sheet">
     <header class="cover">
-      <div class="spine">Easy Tag · Manual 01</div>
+      <div class="spine">EasyTag Pro · Manual 01</div>
       <div class="cover-body">
         <div class="kicker">Installation guide</div>
         <h1>Phone click tracking</h1>
         <p class="lead">Import the container, check three values and publish. No code to write.</p>
-        <div class="meta"><span class="pill">10–15 minutes</span><span class="pill">Google Tag Manager</span><span class="pill">GA4 and Google Ads</span></div>
+        <div class="meta"><span class="pill">10–15 minutes</span><span class="pill">Google Tag Manager</span><span class="pill">Google Ads</span></div>
       </div>
     </header>
     <main>
@@ -281,13 +281,13 @@
 <section id="import"><h2><span class="n">2</span> Import the container</h2><p>Open <a href="https://tagmanager.google.com">tagmanager.google.com</a> with the account that owns the site.</p>
 <ol class="steps"><li><b>01</b><div>Open the site container. If you do not have one, create a Web container.</div></li><li><b>02</b><div>Go to this menu:<div class="path"><span>Admin</span><i>→</i><span>Container</span><i>→</i><span>Import container</span></div></div></li><li><b>03</b><div>Choose the <code>container.json</code> file from the email.</div></li><li><b>04</b><div><strong>Merge</strong> if the container already has tags. <strong>Overwrite</strong> only if it is empty.</div></li><li><b>05</b><div>Read the preview and confirm.</div></li></ol>
 <div class="note"><strong>If you are unsure</strong> Always choose Merge. It does not delete tags that are already there.</div></section>
-<section id="setup"><h2><span class="n">3</span> What to customise</h2><ul class="checks"><li><strong>Google Ads Conversion ID and Label.</strong> If you track an Ads conversion, put your values in the variables already in the container.</li><li><strong>GA4 event.</strong> The expected name is <code>phone_click</code>. Change it only if your property already uses another name.</li><li><strong>Phone trigger.</strong> It fires on <code>tel:</code> links. A button without that link needs a different trigger.</li></ul><div class="warn"><strong>If the number is not clickable</strong> Plain text such as 02 1234567, without <code>href="tel:+39..."</code>, never fires. Make it a link, then test again.</div></section>
+<section id="setup"><h2><span class="n">3</span> What to customise</h2><ul class="checks"><li><strong>Google Ads Conversion ID and Label.</strong> If you track an Ads conversion, put your values in the variables already in the container.</li><li><strong>No GA4 event.</strong> This container sends the Google Ads conversion. A GA4 event is not included in the file.</li><li><strong>Phone trigger.</strong> It fires on <code>tel:</code> links. A button without that link needs a different trigger.</li></ul><div class="warn"><strong>If the number is not clickable</strong> Plain text such as 02 1234567, without <code>href="tel:+39..."</code>, never fires. Make it a link, then test again.</div></section>
 <section id="test"><h2><span class="n">4</span> Test and publish</h2><ol class="steps"><li><b>01</b><div>In GTM click <strong>Preview</strong> and connect the site.</div></li><li><b>02</b><div>On the page, click a phone number.</div></li><li><b>03</b><div>In the debug panel, check that the tag fires.</div></li><li><b>04</b><div>Also open <strong>GA4 → DebugView</strong>. If you use Ads, check Tag Assistant.</div></li><li><b>05</b><div>When the click shows up, click <strong>Submit</strong> and then <strong>Publish</strong>.</div></li></ol></section>
       <section id="help">
         <h2><span class="n">5</span> If something does not fire</h2>
         <p>Email us the site address and a screenshot of the GTM preview. We will adjust the trigger.</p>
         <a class="btn" href="mailto:info@easytag.pro?subject=Support%20Phone%20click%20tracking">Write to info@easytag.pro</a>
-        <footer>Easy Tag · team from Google Krakow<br><a href="https://easytag.pro">easytag.pro</a> · <a href="mailto:info@easytag.pro">info@easytag.pro</a></footer>
+        <footer>EasyTag Pro · team from Google Krakow<br><a href="https://easytag.pro">easytag.pro</a> · <a href="mailto:info@easytag.pro">info@easytag.pro</a></footer>
       </section>
     </main>
   </article>

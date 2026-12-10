@@ -38,16 +38,17 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const url = field(body, 'url', 300);
   const note = typeof body.note === 'string' ? body.note.trim().slice(0, 2000) : '';
 
+  const lang = field(body, 'lang', 2);
   const name = PRODUCTS[prodotto];
-  if (!name || !nome || !cognome || !telefono || !cms || !datalayer || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return res.status(400).send('Compila nome, cognome, email, telefono, CMS e data layer.');
+  if (!name || !nome || !cognome || !cms || !datalayer || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return res.status(400).send('Compila nome, cognome, email, CMS e data layer.');
   }
 
   const text = [
     `Prodotto: ${name}`,
     `Nome: ${nome} ${cognome}`,
     `Email: ${email}`,
-    `Telefono: ${telefono}`,
+    `Telefono: ${telefono || '—'}`,
     `CMS: ${cms}`,
     `Data layer personalizzato: ${datalayer}`,
     `URL: ${url || '—'}`,
@@ -63,6 +64,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     text,
   });
 
-  res.writeHead(303, { Location: `/shop/${prodotto}?inviato=1#preventivo` });
+  const enPath: Record<string, string> = {
+    'tracker-ecommerce': '/en/shop/ecommerce-tracker',
+    'dynamic-remarketing': '/en/shop/dynamic-remarketing',
+    'consent-mode-v2': '/en/shop/consent-mode-v2',
+  };
+  const back = lang === 'en' ? enPath[prodotto] : `/shop/${prodotto}`;
+  res.writeHead(303, { Location: `${back}?inviato=1#preventivo` });
   res.end();
 }

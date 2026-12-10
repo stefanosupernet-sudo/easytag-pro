@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="robots" content="noindex, follow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Manual — Facebook tag | Easy Tag</title>
+  <title>Manual — Facebook tag | EasyTag Pro</title>
   <style>
     :root {
       --ink: #1c1917;
@@ -264,12 +264,12 @@
 <body>
   <article class="sheet">
     <header class="cover">
-      <div class="spine">Easy Tag · Manual 07</div>
+      <div class="spine">EasyTag Pro · Manual 07</div>
       <div class="cover-body">
         <div class="kicker">Installation guide</div>
         <h1>Facebook tag</h1>
         <p class="lead">Import the container, set your Ads IDs and publish. No code to write.</p>
-        <div class="meta"><span class="pill">10–15 minutes</span><span class="pill">Google Tag Manager</span><span class="pill">GA4 and Google Ads</span></div>
+        <div class="meta"><span class="pill">10–15 minutes</span><span class="pill">Google Tag Manager</span><span class="pill">Google Ads</span></div>
       </div>
     </header>
     <main>
@@ -281,13 +281,13 @@
 <section id="import"><h2><span class="n">2</span> Import the container</h2><p>Open <a href="https://tagmanager.google.com">tagmanager.google.com</a> with the account that owns the site.</p>
 <ol class="steps"><li><b>01</b><div>Open the site container. If you do not have one, create a Web container.</div></li><li><b>02</b><div>Go to this menu:<div class="path"><span>Admin</span><i>→</i><span>Container</span><i>→</i><span>Import container</span></div></div></li><li><b>03</b><div>Choose the <code>container.json</code> file from the email.</div></li><li><b>04</b><div><strong>Merge</strong> if the container already has tags. <strong>Overwrite</strong> only if it is empty.</div></li><li><b>05</b><div>Read the preview and confirm.</div></li></ol>
 <div class="note"><strong>If you are unsure</strong> Always choose Merge. It does not delete tags that are already there.</div></section>
-<section id="setup"><h2><span class="n">3</span> What to customise</h2><ul class="checks"><li><strong>Google Ads Conversion ID and Label.</strong> Put your values in the variables already in the container.</li><li><strong>GA4 event.</strong> The expected name is <code>facebook_click</code>. Change it only if your property already uses another name.</li><li><strong>Trigger.</strong> It fires on the link described below. A button without that link needs a different trigger.</li></ul><div class="warn"><strong>Check the link</strong> The icon must be a link to facebook.com or fb.com. A button without <code>href</code> does not fire.</div></section>
+<section id="setup"><h2><span class="n">3</span> What to customise</h2><ul class="checks"><li><strong>Google Ads Conversion ID and Label.</strong> Put your values in the variables already in the container.</li><li><strong>No GA4 event.</strong> This container sends the Google Ads conversion. A GA4 event is not included in the file.</li><li><strong>Trigger.</strong> It fires on the link described below. A button without that link needs a different trigger.</li></ul><div class="warn"><strong>Check the link</strong> The icon must be a link to facebook.com or fb.com. A button without <code>href</code> does not fire.</div></section>
 <section id="test"><h2><span class="n">4</span> Test and publish</h2><ol class="steps"><li><b>01</b><div>In GTM click <strong>Preview</strong> and connect the site.</div></li><li><b>02</b><div>Click the link on the page.</div></li><li><b>03</b><div>In the debug panel, check that the tag fires.</div></li><li><b>04</b><div>Open <strong>GA4 → DebugView</strong> and, if you use Ads, Tag Assistant.</div></li><li><b>05</b><div>Then click <strong>Submit</strong> and <strong>Publish</strong>.</div></li></ol></section>
       <section id="help">
         <h2><span class="n">5</span> If something does not fire</h2>
         <p>Email us the site address and a screenshot of the GTM preview. We will adjust the trigger.</p>
         <a class="btn" href="mailto:info@easytag.pro?subject=Support%20Facebook%20tag">Write to info@easytag.pro</a>
-        <footer>Easy Tag · team from Google Krakow<br><a href="https://easytag.pro">easytag.pro</a> · <a href="mailto:info@easytag.pro">info@easytag.pro</a></footer>
+        <footer>EasyTag Pro · team from Google Krakow<br><a href="https://easytag.pro">easytag.pro</a> · <a href="mailto:info@easytag.pro">info@easytag.pro</a></footer>
       </section>
     </main>
   </article>
