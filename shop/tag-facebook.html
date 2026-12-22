@@ -173,14 +173,14 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/shop/tracking-social-6in1">Sei social in un file · €450</a><span>Facebook, Instagram, LinkedIn, X, YouTube e Telegram. Una rete sola costa meno col tag singolo.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>Vedi i nostri tag</a>
+<a class="solve-jump" href="#offerte">Vedi i nostri tag</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

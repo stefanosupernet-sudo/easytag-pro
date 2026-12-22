@@ -89,6 +89,9 @@
 .pick-price{font-weight:700;font-size:15px}
 .pick-btn{background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:13px;padding:8px 12px;border-radius:8px}
 .inline{color:#1182DE;text-decoration:underline;text-underline-offset:2px}
+.tag-jump{margin:20px 0}
+.tag-jump a{display:inline-flex;align-items:center;background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px}
+.tag-jump a:hover{background:#0B5CAD}
 
 nav.breadcrumb{margin:0 0 18px}
 nav.breadcrumb ol{display:flex;flex-wrap:wrap;align-items:center;gap:0;list-style:none;margin:0;padding:0;font-size:14px;color:#5F6368}
@@ -139,6 +142,7 @@ pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
         <li>I parametri che contano in UE sono ad_storage, analytics_storage, ad_user_data e ad_personalization.</li>
       </ol>
     </aside>
+    <p class="tag-jump"><a href="#offerte">Vedi i nostri tag</a></p>
     <p>Il riferimento ufficiale è la <a class="inline" href="https://developers.google.com/tag-platform/security/guides/consent" target="_blank" rel="noopener noreferrer">guida Google sul Consent Mode</a>.</p>
     <section>
       <h2>Cos’è Google Consent Mode v2</h2>
@@ -173,7 +177,8 @@ pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
     </section>
 
     <section>
-      <h2>Ordine nel dataLayer e in GTM</h2>
+      <p class="tag-jump"><a href="#offerte">Vedi i nostri tag</a></p>
+<h2>Ordine nel dataLayer e in GTM</h2>
       <p>Il comando <code>default</code> deve girare prima dello snippet di Google Tag Manager (<code>gtm.js</code>) o di <code>gtag.js</code>. Se la CMP ha già un template che emette il consenso in Consent Initialization, non va duplicato a mano.</p>
       <h3>1. Stato predefinito, consent default</h3>
       <p>Nell’<code>&lt;head&gt;</code>, prima del contenitore:</p>
@@ -230,6 +235,7 @@ pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
 <article class="faq-item"><h3>Perché il default va impostato prima che partano i tag?</h3><p>Perché un tag partito prima del default può scrivere cookie in contrasto con la scelta iniziale. I tag dello stesso evento devono leggere un solo stato, coerente. L'ordine rispetto alla coda è quello del <a class="inline" href="/datalayer-architettura">DataLayer</a>.</p></article>
 <article class="faq-item"><h3>Perché il Consent Mode non si configura con un tag HTML personalizzato?</h3><p>Un HTML personalizzato scatta in un momento non allineato alla coda e alla valutazione dei tag. Si usano le API di consenso di GTM o <code>gtag('consent', ...)</code> e l'integrazione del CMP.</p></article>
 <article class="faq-item"><h3>Come fa GTM a far vedere lo stesso aggiornamento a tutti i tag?</h3><p>Con le API di consenso e con i controlli già presenti nei modelli di tag nativi. L'update viene elaborato nell'ordine corretto rispetto ai messaggi in coda, non "quando capita".</p></article>
+<p class="tag-jump"><a href="#offerte">Vedi i nostri tag</a></p>
 <h2>Effetti del rifiuto, CMP e verifica</h2>
 <article class="faq-item"><h3>Cosa succede se analytics_storage è denied?</h3><p>I tag di <a class="inline" href="/tag-google-analytics-4">Google Analytics 4</a> non possono leggere o scrivere i cookie di analisi usati per riconoscere utente e sessione. Possono restare ping senza cookie, secondo la configurazione del Consent Mode.</p></article>
 <article class="faq-item"><h3>Cosa succede se ad_storage, ad_user_data o ad_personalization sono denied?</h3><p>Si limita lo storage pubblicitario, l'invio di dati utente a fini ads o la personalizzazione, remarketing incluso. I tag di <a class="inline" href="/tag-nativo-google-ads">Google Ads</a> restano conformi alla scelta. La modellazione, dove prevista, non equivale a ignorare il rifiuto.</p></article>
@@ -260,14 +266,14 @@ pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
     <li><a href="/shop/supporto-5-ore">5 ore di supporto GTM · €500</a><span>Un tag che non parte, un doppio conteggio, o il Consent Mode se il banner c'è già.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>Vedi i nostri tag</a>
+<a class="solve-jump" href="#offerte">Vedi i nostri tag</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

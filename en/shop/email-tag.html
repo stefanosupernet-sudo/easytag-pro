@@ -175,14 +175,14 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/en/shop/support-5-hours">5 hours of GTM support · €500</a><span>A tag that does not fire, a double count, or Consent Mode if the banner is already there.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>See our tags</a>
+<a class="solve-jump" href="#offerte">See our tags</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

@@ -81,6 +81,9 @@
 .pick-price{font-weight:700;font-size:15px}
 .pick-btn{background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:13px;padding:8px 12px;border-radius:8px}
 .inline{color:#1182DE;text-decoration:underline;text-underline-offset:2px}
+.tag-jump{margin:20px 0}
+.tag-jump a{display:inline-flex;align-items:center;background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px}
+.tag-jump a:hover{background:#0B5CAD}
 
 nav.breadcrumb{margin:0 0 18px}
 nav.breadcrumb ol{display:flex;flex-wrap:wrap;align-items:center;gap:0;list-style:none;margin:0;padding:0;font-size:14px;color:#5F6368}
@@ -132,6 +135,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
         <li>A practical implementation sequence in Google Tag Manager and five operational FAQs.</li>
       </ol>
     </aside>
+    <p class="tag-jump"><a href="#offerte">See our tags</a></p>
     <p>The official reference is the <a class="inline" href="https://developers.google.com/tag-platform/gtagjs" target="_blank" rel="noopener noreferrer">Google tag guide</a>.</p>
 
     <section>
@@ -197,7 +201,8 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     </section>
 
     <section>
-      <h2>How to implement it in Google Tag Manager</h2>
+      <p class="tag-jump"><a href="#offerte">See our tags</a></p>
+<h2>How to implement it in Google Tag Manager</h2>
       <p>The sequence we use in EasyTag Pro projects is repeatable. First the measurement plan is settled, then the container. If the conversion is a click already on the page, start from <a class="inline" href="/en/shop/phone-click-tracking">Tracking Click Telefono</a>, <a class="inline" href="/en/shop/email-tag">TAG Email</a> or <a class="inline" href="/en/shop/contact-links">Contatti 3-in-1</a>. For product values and feeds, <a class="inline" href="/en/shop/ecommerce-tracker">Tracker E-commerce</a> and <a class="inline" href="/en/shop/dynamic-remarketing">Dynamic Remarketing</a>.</p>
       <ol>
         <li>In the Google Ads account create (or review) the action: name, category, value, count, window, inclusion in primary actions.</li>
@@ -264,6 +269,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
 <article class="faq-item"><h3>How do you handle consent on conversion and remarketing tags?</h3><p>With Consent Mode: <code>ad_storage</code>, <code>ad_user_data</code> for user data used in advertising, <code>ad_personalization</code> for remarketing and personalized ads. The detail of the <code>default</code> and <code>update</code> commands is in the <a class="inline" href="/en/consent-mode">Consent Mode</a> guide. The package is <a class="inline" href="/en/shop/consent-mode-v2">Consent Mode v2</a>.</p></article>
 <article class="faq-item"><h3>Can you send an event to only one Google Ads account?</h3><p>Yes. <code>send_to</code> on the tag or on the event limits the destination to that account and that label. The other accounts linked on the page do not receive that conversion.</p></article>
 <article class="faq-item"><h3>What is the relationship between the Google tag on all pages and conversion accuracy?</h3><p>A tag present on the whole site keeps first-party cookies and identifiers along the session. Without it, the Conversion Linker does not see the click on the landing page and attribution gets shorter.</p></article>
+<p class="tag-jump"><a href="#offerte">See our tags</a></p>
 <h2>Conversion Linker and first-party cookies</h2>
 <article class="faq-item"><h3>What is the Conversion Linker and what is it for?</h3><p>It stores advertising click data, such as the <code>gclid</code>, in a first-party cookie, so the conversion tag can find it when the action happens, even pages later.</p></article>
 <article class="faq-item"><h3>Why is the Conversion Linker essential with third-party cookie limits?</h3><p>Browsers block or shorten third-party cookies. Saving the click on the site domain makes the conversion readable without that third-party cookie.</p></article>
@@ -303,14 +309,14 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/en/shop/contact-links">Phone, email and WhatsApp · €350</a><span>Three Ads conversions. Worth it if you use at least two channels.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>See our tags</a>
+<a class="solve-jump" href="#offerte">See our tags</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

@@ -79,6 +79,9 @@
 .pick-price{font-weight:700;font-size:15px}
 .pick-btn{background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:13px;padding:8px 12px;border-radius:8px}
 .inline{color:#1182DE;text-decoration:underline;text-underline-offset:2px}
+.tag-jump{margin:20px 0}
+.tag-jump a{display:inline-flex;align-items:center;background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px}
+.tag-jump a:hover{background:#0B5CAD}
 
 nav.breadcrumb{margin:0 0 18px}
 nav.breadcrumb ol{display:flex;flex-wrap:wrap;align-items:center;gap:0;list-style:none;margin:0;padding:0;font-size:14px;color:#5F6368}
@@ -131,6 +134,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
         <li>Typical mistakes — referrals, cross-domain, double counting — and five practical FAQs.</li>
       </ol>
     </aside>
+    <p class="tag-jump"><a href="#offerte">See our tags</a></p>
     <p>The official reference is the <a class="inline" href="https://developers.google.com/analytics/devguides/collection/ga4" target="_blank" rel="noopener noreferrer">Google guide for GA4</a>.</p>
 
     <section>
@@ -166,7 +170,8 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
 
     <section>
       <p>Clicks already on the page (phone, email, social) do not become GA4 events with the containers for sale: those files send a Google Ads conversion. A GA4 event on the same click is added with <a class="inline" href="/en/shop/support-5-hours">hours</a>. The files are <a class="inline" href="/en/shop/phone-click-tracking">Phone click tracking</a>, <a class="inline" href="/en/shop/email-tag">TAG Email</a>, <a class="inline" href="/en/shop/facebook-tag">TAG Facebook</a>, <a class="inline" href="/en/shop/instagram-tag">TAG Instagram</a>, <a class="inline" href="/en/shop/linkedin-tag">TAG LinkedIn</a> and <a class="inline" href="/en/shop/social-tracking">Social tracking 6-in-1</a>.</p>
-      <h2>The ecommerce funnel</h2>
+      <p class="tag-jump"><a href="#offerte">See our tags</a></p>
+<h2>The ecommerce funnel</h2>
       <p>For a store, the schema GA4 recommends covers the steps the sales team already knows. Tie them to a consistent DataLayer, not to CSS selectors in the theme. The package we prepare on this schema is the <a class="inline" href="/en/shop/ecommerce-tracker">Tracker E-commerce</a>.</p>
       <ul>
         <li><code>view_item_list</code>: the user sees a list or a category.</li>
@@ -237,6 +242,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
 <article class="faq-item"><h3>What is the difference between automatic events, enhanced measurement, recommended events and custom events?</h3><p>They are four levels, from the most generic to the one that is most specific to you.</p><ul><li>Automatic: they start with no extra configuration.</li><li>Enhanced measurement: scroll, outbound clicks, on-site search, video, downloads.</li><li>Recommended: Google’s standard names and parameters, useful for reports and product features.</li><li>Custom: actions that only your business defines.</li></ul><p>Enhanced measurement does not replace the <a class="inline" href="/en/shop/ecommerce-tracker">Tracker E-commerce</a> funnel.</p></article>
 <article class="faq-item"><h3>Why does Google Analytics send page_view when the tag starts?</h3><p>Because the Google tag configuration sends a <code>page_view</code> hit by default, unless you turn it off with <code>send_page_view: false</code>. You turn it off in SPAs, and when the page view is published by the dataLayer, as explained in the <a class="inline" href="/en/datalayer-architecture">DataLayer</a> guide.</p></article>
 <article class="faq-item"><h3>How do you send an event with gtag.js, and which parameters does it accept?</h3><p>Syntax: <code>gtag('event', 'nome_evento', { parametro: valore })</code>. The second argument is the event name. The third is an object of event parameters, or of routing toward a destination.</p></article>
+<p class="tag-jump"><a href="#offerte">See our tags</a></p>
 <h2>Parameters, conversions and ecommerce</h2>
 <article class="faq-item"><h3>What is the difference between event parameters and user properties?</h3><p>Event parameters describe that single occurrence: <code>currency</code>, <code>value</code>, <code>transaction_id</code>, <code>search_term</code>. User properties describe who takes the action and they stay attached to later interactions: plan, customer type, area.</p></article>
 <article class="faq-item"><h3>How do you track conversions, that is key events, in Google Analytics?</h3><p>You send the event with the correct name and parameters, then you mark it as a key event in the GA4 property. Typical names: <code>purchase</code>, <code>generate_lead</code>, <code>sign_up</code>. The click containers send that action to Google Ads, not a GA4 event: <a class="inline" href="/en/shop/phone-click-tracking">Phone click tracking</a>, <a class="inline" href="/en/shop/email-tag">TAG Email</a> and, together, <a class="inline" href="/en/shop/contact-links">Contacts 3-in-1</a>.</p></article>
@@ -280,14 +286,14 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/en/shop/consent-mode-v2">Consent Mode on your banner · Quote</a><span>Connects the banner you already have to the Google tags. The guide alone does not switch the tags on.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>See our tags</a>
+<a class="solve-jump" href="#offerte">See our tags</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

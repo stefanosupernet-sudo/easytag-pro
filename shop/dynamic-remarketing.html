@@ -216,14 +216,14 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/shop/supporto-10-ore">10 ore di supporto GTM · €900</a><span>Un sito: contenitore, consenso e le conversioni Ads usate dalle campagne.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>Vedi i nostri tag</a>
+<a class="solve-jump" href="#offerte">Vedi i nostri tag</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

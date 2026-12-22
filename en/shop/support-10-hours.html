@@ -164,14 +164,14 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/en/shop/support-20-hours">20 hours of GTM support · €1,600</a><span>Several sites or an agency queue: one job closes and the next opens.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>See our tags</a>
+<a class="solve-jump" href="#offerte">See our tags</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }

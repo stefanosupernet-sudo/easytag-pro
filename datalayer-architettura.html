@@ -78,6 +78,9 @@
 .pick-price{font-weight:700;font-size:15px}
 .pick-btn{background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:13px;padding:8px 12px;border-radius:8px}
 .inline{color:#1182DE;text-decoration:underline;text-underline-offset:2px}
+.tag-jump{margin:20px 0}
+.tag-jump a{display:inline-flex;align-items:center;background:#1182DE;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:15px;padding:12px 18px;border-radius:999px}
+.tag-jump a:hover{background:#0B5CAD}
 
 nav.breadcrumb{margin:0 0 18px}
 nav.breadcrumb ol{display:flex;flex-wrap:wrap;align-items:center;gap:0;list-style:none;margin:0;padding:0;font-size:14px;color:#5F6368}
@@ -129,6 +132,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
         <li>Errori frequenti da evitare e cinque FAQ operative per team marketing e tecnici.</li>
       </ol>
     </aside>
+    <p class="tag-jump"><a href="#offerte">Vedi i nostri tag</a></p>
 
     <section>
       <h2>Cos’è il DataLayer</h2>
@@ -182,7 +186,8 @@ dataLayer.push({
     </section>
 
     <section>
-      <h2>Come costruire il DataLayer</h2>
+      <p class="tag-jump"><a href="#offerte">Vedi i nostri tag</a></p>
+<h2>Come costruire il DataLayer</h2>
       <p>Costruire il DataLayer significa prima di tutto decidere <em>quali azioni contano</em> per il business e quali dati devono accompagnarle. Si parte da un piano di misurazione: pagine viste rilevanti, lead, iscrizioni, aggiunte al carrello, acquisti, click su telefono o WhatsApp. Per ogni azione si definisce un nome evento stabile e un elenco di parametri.</p>
       <p>Poi si stabilisce <em>chi scrive</em> nel DataLayer. Di solito è il codice del sito o del CMS: un template della thank-you page, un modulo dopo l’invio del form, un gestore del click su un pulsante. Il marketing non dovrebbe dover “raspizzare” il DOM se il dato può essere dichiarato all’origine.</p>
       <p>Un buon disegno separa i dati di pagina (titolo, percorso, tipo contenuto) dai dati di interazione (click, invio form) e dai dati transazionali (ordine, prodotti, valore). Su ogni caricamento pagina puoi dichiarare le variabili di contesto subito dopo l’inizializzazione, così sono disponibili quando si carica il contenitore GTM:</p>
@@ -262,6 +267,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
 <article class="faq-item"><h3>Cos'è esattamente il dataLayer nella Tag Platform di Google?</h3><p>Il <code>dataLayer</code> è un array JavaScript globale, di default <code>window.dataLayer</code>, che passa variabili ed eventi dalla pagina a Google Tag Manager e a <code>gtag.js</code>.</p><ul><li>Non si leggono prezzi, id o stati del form dal DOM.</li><li>I container come il <a class="inline" href="/shop/tracker-ecommerce">Tracker E-commerce</a> e il <a class="inline" href="/shop/dynamic-remarketing">Dynamic Remarketing</a> dipendono da questo livello.</li><li>La guida operativa è questa pagina; il contesto del team è in <a class="inline" href="/chi-siamo">Chi siamo</a>.</li></ul></article>
 <article class="faq-item"><h3>Perché il dataLayer si inizializza con window.dataLayer = window.dataLayer || [] prima dello snippet?</h3><p>Per creare l'array solo se non esiste, senza cancellare push già presenti. GTM e <code>gtag.js</code> trovano così un'istanza valida all'avvio. Lo snippet di Google Tag Manager va caricato dopo questa riga, come descritto nella sezione di installazione di questa guida.</p></article>
 <article class="faq-item"><h3>Cosa succede se si sovrascrive window.dataLayer = [] o window.dataLayer = {} dopo il caricamento?</h3><p>Si rompe il riferimento su cui GTM e <code>gtag.js</code> hanno agganciato listener e coda interna.</p><ul><li>Gli eventi già in coda si perdono.</li><li>I tag non partono o partono con dati incoerenti.</li><li>Non usare un oggetto <code>{}</code>: il dataLayer è un array, non una mappa.</li></ul></article>
+<p class="tag-jump"><a href="#offerte">Vedi i nostri tag</a></p>
 <h2>Coda FIFO e dataLayer.push</h2>
 <article class="faq-item"><h3>Come elabora i messaggi il dataLayer?</h3><p>Con una coda FIFO (First-In, First-Out): i push si leggono uno alla volta, nell'ordine di arrivo. Se il messaggio contiene <code>event</code>, Google Tag Manager valuta i trigger e attiva i tag collegati prima di passare al messaggio successivo.</p></article>
 <article class="faq-item"><h3>Cosa significa che un dataLayer.push() da uno script esterno o da un Custom HTML viene accodato?</h3><p>L'esecuzione è asincrona rispetto agli eventi già in coda. Una variabile scritta senza <code>event</code> può non essere ancora visibile quando scatta l'evento successivo. Per sincronizzare, invia sempre una chiave <code>event</code> dedicata e usa un attivatore Evento personalizzato. È il modo in cui il <a class="inline" href="/shop/tracking-click-telefono">Tracking Click Telefono</a> e il <a class="inline" href="/shop/tag-email">TAG Email</a> pubblicano il click.</p></article>
@@ -305,14 +311,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
     <li><a href="/shop/supporto-10-ore">10 ore di supporto GTM · €900</a><span>Un sito: contenitore, consenso e le conversioni Ads usate dalle campagne.</span></li>
   </ul>
 </section>
-<a class="solve-jump" href="#offerte" hidden>Vedi i nostri tag</a>
+<a class="solve-jump" href="#offerte">Vedi i nostri tag</a>
 <script>
 (function(){
   var link=document.querySelector('.solve-jump');
   var box=document.getElementById('offerte');
   if(!link||!box) return;
   var onScreen=false;
-  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  function paint(){ link.hidden = onScreen; }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
   }
