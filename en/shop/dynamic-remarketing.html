@@ -131,6 +131,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     </div>
     <div class="content">
       <p>A quote for Google Ads dynamic remarketing: product events (<code>view_item</code>, <code>add_to_cart</code>, <code>purchase</code>) with the id that matches the Merchant Center feed. This is not the Meta pixel and not a generic container.</p>
+      <p>The old <code>ecomm_prodid</code> parameter is not enough. Google Ads reads the id on the product events, and that id has to be the same as the Merchant Center feed.</p>
       <h2>What the quote includes</h2>
       <ul>
         <li>A check that the product id in the data layer is the same id as in the feed.</li>

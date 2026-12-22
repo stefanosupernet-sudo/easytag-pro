@@ -119,6 +119,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
   <article>
     <h1>DataLayer: what it is, why it matters, and how to install it</h1>
 
+    <p><code>window.dataLayer</code> is an array. <code>dataLayer.push()</code> adds a message, with the event and its parameters, and Google Tag Manager reads it in order. It is not a tag and it is not GA4: it is the queue between the page and the tags. If the push runs before the array exists, the event is not queued.</p>
     <aside class="summary" aria-label="Page summary">
       <h2>In brief</h2>
       <ol>

@@ -129,6 +129,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     </div>
     <div class="content">
       <p>Preventivo per il remarketing dinamico di Google Ads: gli eventi di prodotto (<code>view_item</code>, <code>add_to_cart</code>, <code>purchase</code>) con l'id che coincide con il feed di Merchant Center. Non è il pixel di Meta e non è un container generico.</p>
+      <p>Il parametro vecchio <code>ecomm_prodid</code> non basta. Google Ads legge l'id degli eventi prodotto, e quell'id deve essere lo stesso del feed Merchant Center.</p>
       <h2>Cosa entra nel preventivo</h2>
       <ul>
         <li>Controllo che l'id prodotto nel data layer sia lo stesso id del feed.</li>

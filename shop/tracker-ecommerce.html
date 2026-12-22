@@ -129,6 +129,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     </div>
     <div class="content">
       <p>Implementazione su preventivo del funnel e-commerce in Google Tag Manager: <code>view_item</code>, <code>add_to_cart</code>, <code>begin_checkout</code> e <code>purchase</code>, con valore, valuta e <code>transaction_id</code>. Non è un container uguale per tutti, perché il data layer dipende dal CMS. Non promettiamo un file standard a €150.</p>
+      <p>Nel <code>purchase</code> i prodotti vanno nell'array <code>items</code>, non in campi piatti: è lo schema che GA4 si aspetta, con <code>item_id</code>, prezzo e quantità. Senza quel formato il funnel non si legge.</p>
       <h2>Cosa entra nel preventivo</h2>
       <ul>
         <li>Lettura del data layer già presente, o dello schema da far pubblicare al sito.</li>

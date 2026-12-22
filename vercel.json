@@ -16,6 +16,11 @@
       "permanent": true
     },
     {
+      "source": "/it",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/en/chi-siamo",
       "destination": "/en/about",
       "permanent": true

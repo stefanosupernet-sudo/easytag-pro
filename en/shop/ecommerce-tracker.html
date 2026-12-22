@@ -131,6 +131,7 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     </div>
     <div class="content">
       <p>A quoted implementation of the e-commerce funnel in Google Tag Manager: <code>view_item</code>, <code>add_to_cart</code>, <code>begin_checkout</code> and <code>purchase</code>, with value, currency and <code>transaction_id</code>. It is not the same container for every shop, because the data layer depends on the CMS. We do not sell a standard file for €150.</p>
+      <p>On <code>purchase</code>, products belong in the <code>items</code> array, not in flat fields: that is the shape GA4 expects, with <code>item_id</code>, price and quantity. Without that shape the funnel cannot be read.</p>
       <h2>What the quote includes</h2>
       <ul>
         <li>A reading of the data layer you already have, or of the schema the site still needs to publish.</li>
