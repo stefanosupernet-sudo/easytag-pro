@@ -68,8 +68,8 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
       <nav id="main-nav" class="nav" role="navigation" aria-label="Main navigation"><a href="/en">Home</a><a href="/en/shop">Shop</a><details class="nav-group"><summary>About</summary><div class="submenu"><a href="/en/about">Overview</a></div></details><details class="nav-group"><summary>Guides</summary><div class="submenu"><a href="/en/google-ads">Google Ads native tag</a><a href="/en/google-analytics-4">Google Analytics 4</a><a href="/en/datalayer-architecture">DataLayer architecture</a><a href="/en/consent-mode">Consent Mode</a></div></details><a href="/en/faq">FAQ</a><a href="/en/contact" class="active" aria-current="page">Contact</a><div class="lang"><a href="/contatti">IT</a><a href="/en/contact" class="active" aria-current="true">EN</a></div></nav></div></header>
   <section class="hero" id="main-content"><nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/en">Home</a></li><li><span aria-current="page">Contact</span></li></ol></nav><h1>Let’s talk</h1><p>Write to us about a project, a technical engagement or an ongoing collaboration.</p></section>
   <main><div class="contact-grid"><div><h2>Information</h2><p><strong>Email:</strong> info@easytag.pro</p><p>We reply within one working day. Analytics 4 Sp. z o.o., ul. Kordiana 54, 30-653 Kraków, Poland.</p><h2>What to write about</h2><ul><li>A ready-made container from the <a href="/en/shop">shop</a>, such as <a href="/en/shop/phone-click-tracking">phone click tracking</a> or <a href="/en/shop/contact-links">contacts 3-in-1</a>.</li><li>A quote for <a href="/en/shop/ecommerce-tracker">e-commerce tracking</a>, <a href="/en/shop/dynamic-remarketing">dynamic remarketing</a> or <a href="/en/shop/consent-mode-v2">Consent Mode v2</a>.</li><li>Technical hours on Google Tag Manager, GA4 or Google Ads.</li></ul><p>For a published guide, start from the <a href="/en/google-ads">Google Ads native tag</a> page or the <a href="/en/faq">FAQ</a>.</p></div><div class="form"><form action="/api/contact" method="post"><input type="hidden" name="lang" value="en"><p id="sent" hidden style="background:#E8F3FC;padding:10px 12px;border-radius:8px">Message sent. We reply within one working day.</p><label>Full name</label><input type="text" name="nome" required><label>Email</label><input type="email" name="email" required><label>Message</label><textarea name="messaggio" required rows="5"></textarea><p style="font-size:13px;color:#5F6368">The message is sent from the site to info@easytag.pro. It does not open your mail program. Controller: Analytics 4 Sp. z o.o. <a href="/en/cookies">Privacy notice</a>.</p><button type="submit">Send</button></form><script>if(location.search.indexOf("inviato=1")!==-1){var s=document.getElementById("sent");if(s)s.hidden=false;}</script></div></div></main>
-  <section class="solve" aria-label="Before you write, check if the file already exists">
-<style>.solve{max-width:860px;margin:8px auto 28px;padding:18px 20px;border:1px solid #E8EAED;border-radius:12px;background:#F8F9FA}.solve h2{font-size:18px;margin:0 0 8px;font-weight:500;line-height:1.3}.solve>p{margin:0 0 12px;color:#5F6368}.solve ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.solve li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E8EAED;border-radius:8px}.solve a{color:#1182DE;font-weight:600;text-decoration:none}.solve a:hover{text-decoration:underline}.solve span{color:#5F6368;font-size:14px}</style>
+  <section class="solve" id="offerte" aria-label="Before you write, check if the file already exists">
+<style>.solve{max-width:860px;margin:8px auto 28px;padding:18px 20px;border:1px solid #E8EAED;border-radius:12px;background:#F8F9FA}.solve h2{font-size:18px;margin:0 0 8px;font-weight:500;line-height:1.3}.solve>p{margin:0 0 12px;color:#5F6368}.solve ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.solve li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E8EAED;border-radius:8px}.solve a{color:#1182DE;font-weight:600;text-decoration:none}.solve a:hover{text-decoration:underline}.solve span{color:#5F6368;font-size:14px}.solve{scroll-margin-top:84px}.solve-jump{position:fixed;right:16px;bottom:16px;z-index:8000;background:#1182DE;color:#fff;font:600 14.5px Inter,-apple-system,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(17,130,222,.35)}.solve-jump:hover{background:#0B5CAD;color:#fff}.solve-jump[hidden]{display:none}@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style>
   <h2>Before you write, check if the file already exists</h2>
   <p>A standard click does not need a project. You buy it and import it.</p>
   <ul>
@@ -79,6 +79,22 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/en/shop/support-10-hours">10 hours of GTM support · €900</a><span>One site: container, consent and the Ads conversions the campaigns use.</span></li>
   </ul>
 </section>
+<a class="solve-jump" href="#offerte" hidden>See our tags</a>
+<script>
+(function(){
+  var link=document.querySelector('.solve-jump');
+  var box=document.getElementById('offerte');
+  if(!link||!box) return;
+  var onScreen=false;
+  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
+  }
+  window.addEventListener('scroll', paint, {passive:true});
+  paint();
+})();
+</script>
+
 <footer class="footer">© 2026 EasyTag Pro · <a href="/en/about">About</a> · <a href="/en/terms">Terms</a></footer>
 <script>
   (function(){

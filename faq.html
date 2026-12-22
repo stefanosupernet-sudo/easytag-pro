@@ -127,8 +127,8 @@
     <article class="faq-item"><h3>A cosa servono le ore di supporto Google Tag Manager?</h3><p>Non sono un JSON. Sono tempo di una persona sul contenitore: <a href="/shop/supporto-5-ore">5 ore</a> per un tag rotto o il consenso su un sito, <a href="/shop/supporto-10-ore">10 ore</a> per un sito intero, <a href="/shop/supporto-20-ore">20 ore</a> per più siti o un'agenzia. Scadono a 12 mesi.</p></article>
         </div>
 </main>
-<section class="solve" aria-label="Il file che risponde alla domanda">
-<style>.solve{max-width:860px;margin:8px auto 28px;padding:18px 20px;border:1px solid #E8EAED;border-radius:12px;background:#F8F9FA}.solve h2{font-size:18px;margin:0 0 8px;font-weight:500;line-height:1.3}.solve>p{margin:0 0 12px;color:#5F6368}.solve ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.solve li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E8EAED;border-radius:8px}.solve a{color:#1182DE;font-weight:600;text-decoration:none}.solve a:hover{text-decoration:underline}.solve span{color:#5F6368;font-size:14px}</style>
+<section class="solve" id="offerte" aria-label="Il file che risponde alla domanda">
+<style>.solve{max-width:860px;margin:8px auto 28px;padding:18px 20px;border:1px solid #E8EAED;border-radius:12px;background:#F8F9FA}.solve h2{font-size:18px;margin:0 0 8px;font-weight:500;line-height:1.3}.solve>p{margin:0 0 12px;color:#5F6368}.solve ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.solve li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E8EAED;border-radius:8px}.solve a{color:#1182DE;font-weight:600;text-decoration:none}.solve a:hover{text-decoration:underline}.solve span{color:#5F6368;font-size:14px}.solve{scroll-margin-top:84px}.solve-jump{position:fixed;right:16px;bottom:16px;z-index:8000;background:#1182DE;color:#fff;font:600 14.5px Inter,-apple-system,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(17,130,222,.35)}.solve-jump:hover{background:#0B5CAD;color:#fff}.solve-jump[hidden]{display:none}@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style>
   <h2>Il file che risponde alla domanda</h2>
   <p>Se la domanda è «come lo conto», il container è già fatto.</p>
   <ul>
@@ -138,6 +138,22 @@
     <li><a href="/shop/supporto-5-ore">5 ore di supporto GTM · €500</a><span>Un tag che non parte, un doppio conteggio, o il Consent Mode se il banner c'è già.</span></li>
   </ul>
 </section>
+<a class="solve-jump" href="#offerte" hidden>Vedi i nostri tag</a>
+<script>
+(function(){
+  var link=document.querySelector('.solve-jump');
+  var box=document.getElementById('offerte');
+  if(!link||!box) return;
+  var onScreen=false;
+  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
+  }
+  window.addEventListener('scroll', paint, {passive:true});
+  paint();
+})();
+</script>
+
 <footer class="footer"><div class="footer-inner"><div><h4>EasyTag Pro</h4><p>Fondata da professionisti che dal 2019 hanno lavorato sui tag negli uffici Google di Cracovia. Società indipendente, non affiliata a Google.</p></div><div><h4>Shop</h4><a href="/shop">Tutti i prodotti</a><a href="/shop/tracking-click-telefono">Tracking Telefono</a><a href="/shop/tag-email">TAG Email</a></div><div><h4>Info</h4><a href="/faq">FAQ</a><a href="/chi-siamo">Chi siamo</a><a href="/contatti">Contatti</a></div><div><h4>Legale</h4><a href="/cookie">Privacy</a><a href="/termini">Termini</a></div></div><div class="footer-bottom">© 2026 EasyTag Pro · Prezzi IVA inclusa</div></footer>
   <script>
   (function(){

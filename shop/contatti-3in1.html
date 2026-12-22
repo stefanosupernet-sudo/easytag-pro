@@ -162,8 +162,8 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
       <a href="https://buy.stripe.com/dRm28r1APgCz9Bd4I10RG02" class="btn btn-primary">Acquista ora – €350</a>
       <p class="note">Checkout sicuro Stripe · Prezzo IVA inclusa</p>
     </div>
-    <section class="solve" aria-label="Se ti serve un canale solo, o i social">
-<style>.solve{max-width:860px;margin:8px auto 28px;padding:18px 20px;border:1px solid #E8EAED;border-radius:12px;background:#F8F9FA}.solve h2{font-size:18px;margin:0 0 8px;font-weight:500;line-height:1.3}.solve>p{margin:0 0 12px;color:#5F6368}.solve ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.solve li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E8EAED;border-radius:8px}.solve a{color:#1182DE;font-weight:600;text-decoration:none}.solve a:hover{text-decoration:underline}.solve span{color:#5F6368;font-size:14px}</style>
+    <section class="solve" id="offerte" aria-label="Se ti serve un canale solo, o i social">
+<style>.solve{max-width:860px;margin:8px auto 28px;padding:18px 20px;border:1px solid #E8EAED;border-radius:12px;background:#F8F9FA}.solve h2{font-size:18px;margin:0 0 8px;font-weight:500;line-height:1.3}.solve>p{margin:0 0 12px;color:#5F6368}.solve ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.solve li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fff;border:1px solid #E8EAED;border-radius:8px}.solve a{color:#1182DE;font-weight:600;text-decoration:none}.solve a:hover{text-decoration:underline}.solve span{color:#5F6368;font-size:14px}.solve{scroll-margin-top:84px}.solve-jump{position:fixed;right:16px;bottom:16px;z-index:8000;background:#1182DE;color:#fff;font:600 14.5px Inter,-apple-system,sans-serif;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 22px rgba(17,130,222,.35)}.solve-jump:hover{background:#0B5CAD;color:#fff}.solve-jump[hidden]{display:none}@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}</style>
   <h2>Se ti serve un canale solo, o i social</h2>
   <p>Questo file fa una cosa sola. Se il click da contare è un altro, il container è già pronto.</p>
   <ul>
@@ -172,6 +172,22 @@ nav.breadcrumb [aria-current="page"]{color:#202124;font-weight:600}
     <li><a href="/shop/tracking-social-6in1">Sei social in un file · €450</a><span>Facebook, Instagram, LinkedIn, X, YouTube e Telegram. Una rete sola costa meno col tag singolo.</span></li>
   </ul>
 </section>
+<a class="solve-jump" href="#offerte" hidden>Vedi i nostri tag</a>
+<script>
+(function(){
+  var link=document.querySelector('.solve-jump');
+  var box=document.getElementById('offerte');
+  if(!link||!box) return;
+  var onScreen=false;
+  function paint(){ link.hidden = onScreen || window.scrollY < 420; }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ onScreen=es[0].isIntersecting; paint(); }, {threshold:0.25}).observe(box);
+  }
+  window.addEventListener('scroll', paint, {passive:true});
+  paint();
+})();
+</script>
+
   </div>
   <footer class="footer">© 2026 EasyTag Pro · società indipendente, non affiliata a Google · <a href="/termini">Termini</a></footer>
   <script>
