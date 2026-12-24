@@ -32,312 +32,567 @@
     },
     {
       "source": "/en/chi-siamo",
-      "destination": "/en/about",
+      "destination": "https://www.easytag.pro/en/about",
       "permanent": true
     },
     {
       "source": "/en/chi-siamo.html",
-      "destination": "/en/about",
+      "destination": "https://www.easytag.pro/en/about",
       "permanent": true
     },
     {
       "source": "/en/contatti",
-      "destination": "/en/contact",
+      "destination": "https://www.easytag.pro/en/contact",
       "permanent": true
     },
     {
       "source": "/en/contatti.html",
-      "destination": "/en/contact",
+      "destination": "https://www.easytag.pro/en/contact",
       "permanent": true
     },
     {
       "source": "/en/datalayer-architettura",
-      "destination": "/en/datalayer-architecture",
+      "destination": "https://www.easytag.pro/en/datalayer-architecture",
       "permanent": true
     },
     {
       "source": "/en/datalayer-architettura.html",
-      "destination": "/en/datalayer-architecture",
+      "destination": "https://www.easytag.pro/en/datalayer-architecture",
       "permanent": true
     },
     {
       "source": "/en/tag-google-analytics-4",
-      "destination": "/en/google-analytics-4",
+      "destination": "https://www.easytag.pro/en/google-analytics-4",
       "permanent": true
     },
     {
       "source": "/en/tag-google-analytics-4.html",
-      "destination": "/en/google-analytics-4",
+      "destination": "https://www.easytag.pro/en/google-analytics-4",
       "permanent": true
     },
     {
       "source": "/en/tag-nativo-google-ads",
-      "destination": "/en/google-ads",
+      "destination": "https://www.easytag.pro/en/google-ads",
       "permanent": true
     },
     {
       "source": "/en/tag-nativo-google-ads.html",
-      "destination": "/en/google-ads",
+      "destination": "https://www.easytag.pro/en/google-ads",
       "permanent": true
     },
     {
       "source": "/en/shop/tracking-click-telefono",
-      "destination": "/en/shop/phone-click-tracking",
+      "destination": "https://www.easytag.pro/en/shop/phone-click-tracking",
       "permanent": true
     },
     {
       "source": "/en/shop/tracking-click-telefono.html",
-      "destination": "/en/shop/phone-click-tracking",
+      "destination": "https://www.easytag.pro/en/shop/phone-click-tracking",
       "permanent": true
     },
     {
       "source": "/en/shop/tracking-social-6in1",
-      "destination": "/en/shop/social-tracking",
+      "destination": "https://www.easytag.pro/en/shop/social-tracking",
       "permanent": true
     },
     {
       "source": "/en/shop/tracking-social-6in1.html",
-      "destination": "/en/shop/social-tracking",
+      "destination": "https://www.easytag.pro/en/shop/social-tracking",
       "permanent": true
     },
     {
       "source": "/en/shop/contatti-3in1",
-      "destination": "/en/shop/contact-links",
+      "destination": "https://www.easytag.pro/en/shop/contact-links",
       "permanent": true
     },
     {
       "source": "/en/shop/contatti-3in1.html",
-      "destination": "/en/shop/contact-links",
+      "destination": "https://www.easytag.pro/en/shop/contact-links",
       "permanent": true
     },
     {
       "source": "/en/shop/supporto-5-ore",
-      "destination": "/en/shop/support-5-hours",
+      "destination": "https://www.easytag.pro/en/shop/support-5-hours",
       "permanent": true
     },
     {
       "source": "/en/shop/supporto-5-ore.html",
-      "destination": "/en/shop/support-5-hours",
+      "destination": "https://www.easytag.pro/en/shop/support-5-hours",
       "permanent": true
     },
     {
       "source": "/en/shop/supporto-10-ore",
-      "destination": "/en/shop/support-10-hours",
+      "destination": "https://www.easytag.pro/en/shop/support-10-hours",
       "permanent": true
     },
     {
       "source": "/en/shop/supporto-10-ore.html",
-      "destination": "/en/shop/support-10-hours",
+      "destination": "https://www.easytag.pro/en/shop/support-10-hours",
       "permanent": true
     },
     {
       "source": "/en/shop/supporto-20-ore",
-      "destination": "/en/shop/support-20-hours",
+      "destination": "https://www.easytag.pro/en/shop/support-20-hours",
       "permanent": true
     },
     {
       "source": "/en/shop/supporto-20-ore.html",
-      "destination": "/en/shop/support-20-hours",
+      "destination": "https://www.easytag.pro/en/shop/support-20-hours",
       "permanent": true
     },
     {
       "source": "/en/shop/tracker-ecommerce",
-      "destination": "/en/shop/ecommerce-tracker",
+      "destination": "https://www.easytag.pro/en/shop/ecommerce-tracker",
       "permanent": true
     },
     {
       "source": "/en/shop/tracker-ecommerce.html",
-      "destination": "/en/shop/ecommerce-tracker",
+      "destination": "https://www.easytag.pro/en/shop/ecommerce-tracker",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-email",
-      "destination": "/en/shop/email-tag",
+      "destination": "https://www.easytag.pro/en/shop/email-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-email.html",
-      "destination": "/en/shop/email-tag",
+      "destination": "https://www.easytag.pro/en/shop/email-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-facebook",
-      "destination": "/en/shop/facebook-tag",
+      "destination": "https://www.easytag.pro/en/shop/facebook-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-facebook.html",
-      "destination": "/en/shop/facebook-tag",
+      "destination": "https://www.easytag.pro/en/shop/facebook-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-instagram",
-      "destination": "/en/shop/instagram-tag",
+      "destination": "https://www.easytag.pro/en/shop/instagram-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-instagram.html",
-      "destination": "/en/shop/instagram-tag",
+      "destination": "https://www.easytag.pro/en/shop/instagram-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-linkedin",
-      "destination": "/en/shop/linkedin-tag",
+      "destination": "https://www.easytag.pro/en/shop/linkedin-tag",
       "permanent": true
     },
     {
       "source": "/en/shop/tag-linkedin.html",
-      "destination": "/en/shop/linkedin-tag",
+      "destination": "https://www.easytag.pro/en/shop/linkedin-tag",
       "permanent": true
     },
     {
       "source": "/index",
-      "destination": "/",
+      "destination": "https://www.easytag.pro/",
       "permanent": true
     },
     {
       "source": "/shop/index",
-      "destination": "/shop",
+      "destination": "https://www.easytag.pro/shop",
       "permanent": true
     },
     {
       "source": "/en/index",
-      "destination": "/en",
+      "destination": "https://www.easytag.pro/en",
       "permanent": true
     },
     {
       "source": "/en/shop/index",
-      "destination": "/en/shop",
+      "destination": "https://www.easytag.pro/en/shop",
       "permanent": true
     },
     {
       "source": "/tracking-click-telefono",
-      "destination": "/shop/tracking-click-telefono",
+      "destination": "https://www.easytag.pro/shop/tracking-click-telefono",
       "permanent": true
     },
     {
       "source": "/tracking-click-telefono.html",
-      "destination": "/shop/tracking-click-telefono",
+      "destination": "https://www.easytag.pro/shop/tracking-click-telefono",
       "permanent": true
     },
     {
       "source": "/tracking-social-6in1",
-      "destination": "/shop/tracking-social-6in1",
+      "destination": "https://www.easytag.pro/shop/tracking-social-6in1",
       "permanent": true
     },
     {
       "source": "/tracking-social-6in1.html",
-      "destination": "/shop/tracking-social-6in1",
+      "destination": "https://www.easytag.pro/shop/tracking-social-6in1",
       "permanent": true
     },
     {
       "source": "/contatti-3in1",
-      "destination": "/shop/contatti-3in1",
+      "destination": "https://www.easytag.pro/shop/contatti-3in1",
       "permanent": true
     },
     {
       "source": "/contatti-3in1.html",
-      "destination": "/shop/contatti-3in1",
+      "destination": "https://www.easytag.pro/shop/contatti-3in1",
       "permanent": true
     },
     {
       "source": "/supporto-5-ore",
-      "destination": "/shop/supporto-5-ore",
+      "destination": "https://www.easytag.pro/shop/supporto-5-ore",
       "permanent": true
     },
     {
       "source": "/supporto-5-ore.html",
-      "destination": "/shop/supporto-5-ore",
+      "destination": "https://www.easytag.pro/shop/supporto-5-ore",
       "permanent": true
     },
     {
       "source": "/supporto-10-ore",
-      "destination": "/shop/supporto-10-ore",
+      "destination": "https://www.easytag.pro/shop/supporto-10-ore",
       "permanent": true
     },
     {
       "source": "/supporto-10-ore.html",
-      "destination": "/shop/supporto-10-ore",
+      "destination": "https://www.easytag.pro/shop/supporto-10-ore",
       "permanent": true
     },
     {
       "source": "/supporto-20-ore",
-      "destination": "/shop/supporto-20-ore",
+      "destination": "https://www.easytag.pro/shop/supporto-20-ore",
       "permanent": true
     },
     {
       "source": "/supporto-20-ore.html",
-      "destination": "/shop/supporto-20-ore",
+      "destination": "https://www.easytag.pro/shop/supporto-20-ore",
       "permanent": true
     },
     {
       "source": "/tracker-ecommerce",
-      "destination": "/shop/tracker-ecommerce",
+      "destination": "https://www.easytag.pro/shop/tracker-ecommerce",
       "permanent": true
     },
     {
       "source": "/tracker-ecommerce.html",
-      "destination": "/shop/tracker-ecommerce",
+      "destination": "https://www.easytag.pro/shop/tracker-ecommerce",
       "permanent": true
     },
     {
       "source": "/dynamic-remarketing",
-      "destination": "/shop/dynamic-remarketing",
+      "destination": "https://www.easytag.pro/shop/dynamic-remarketing",
       "permanent": true
     },
     {
       "source": "/dynamic-remarketing.html",
-      "destination": "/shop/dynamic-remarketing",
+      "destination": "https://www.easytag.pro/shop/dynamic-remarketing",
       "permanent": true
     },
     {
       "source": "/tag-email",
-      "destination": "/shop/tag-email",
+      "destination": "https://www.easytag.pro/shop/tag-email",
       "permanent": true
     },
     {
       "source": "/tag-email.html",
-      "destination": "/shop/tag-email",
+      "destination": "https://www.easytag.pro/shop/tag-email",
       "permanent": true
     },
     {
       "source": "/tag-facebook",
-      "destination": "/shop/tag-facebook",
+      "destination": "https://www.easytag.pro/shop/tag-facebook",
       "permanent": true
     },
     {
       "source": "/tag-facebook.html",
-      "destination": "/shop/tag-facebook",
+      "destination": "https://www.easytag.pro/shop/tag-facebook",
       "permanent": true
     },
     {
       "source": "/tag-instagram",
-      "destination": "/shop/tag-instagram",
+      "destination": "https://www.easytag.pro/shop/tag-instagram",
       "permanent": true
     },
     {
       "source": "/tag-instagram.html",
-      "destination": "/shop/tag-instagram",
+      "destination": "https://www.easytag.pro/shop/tag-instagram",
       "permanent": true
     },
     {
       "source": "/tag-linkedin",
-      "destination": "/shop/tag-linkedin",
+      "destination": "https://www.easytag.pro/shop/tag-linkedin",
       "permanent": true
     },
     {
       "source": "/tag-linkedin.html",
-      "destination": "/shop/tag-linkedin",
+      "destination": "https://www.easytag.pro/shop/tag-linkedin",
       "permanent": true
     },
     {
       "source": "/consent-mode-v2",
-      "destination": "/shop/consent-mode-v2",
+      "destination": "https://www.easytag.pro/shop/consent-mode-v2",
       "permanent": true
     },
     {
       "source": "/consent-mode-v2.html",
-      "destination": "/shop/consent-mode-v2",
+      "destination": "https://www.easytag.pro/shop/consent-mode-v2",
+      "permanent": true
+    },
+    {
+      "source": "/chi-siamo.html",
+      "destination": "https://www.easytag.pro/chi-siamo",
+      "permanent": true
+    },
+    {
+      "source": "/tag-nativo-google-ads.html",
+      "destination": "https://www.easytag.pro/tag-nativo-google-ads",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "https://www.easytag.pro/faq",
+      "permanent": true
+    },
+    {
+      "source": "/contatti.html",
+      "destination": "https://www.easytag.pro/contatti",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "https://www.easytag.pro/",
+      "permanent": true
+    },
+    {
+      "source": "/success.html",
+      "destination": "https://www.easytag.pro/success",
+      "permanent": true
+    },
+    {
+      "source": "/termini.html",
+      "destination": "https://www.easytag.pro/termini",
+      "permanent": true
+    },
+    {
+      "source": "/consent-mode.html",
+      "destination": "https://www.easytag.pro/consent-mode",
+      "permanent": true
+    },
+    {
+      "source": "/cookie.html",
+      "destination": "https://www.easytag.pro/cookie",
+      "permanent": true
+    },
+    {
+      "source": "/datalayer-architettura.html",
+      "destination": "https://www.easytag.pro/datalayer-architettura",
+      "permanent": true
+    },
+    {
+      "source": "/tag-google-analytics-4.html",
+      "destination": "https://www.easytag.pro/tag-google-analytics-4",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tag-facebook.html",
+      "destination": "https://www.easytag.pro/shop/tag-facebook",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tag-linkedin.html",
+      "destination": "https://www.easytag.pro/shop/tag-linkedin",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tracking-social-6in1.html",
+      "destination": "https://www.easytag.pro/shop/tracking-social-6in1",
+      "permanent": true
+    },
+    {
+      "source": "/shop/supporto-10-ore.html",
+      "destination": "https://www.easytag.pro/shop/supporto-10-ore",
+      "permanent": true
+    },
+    {
+      "source": "/shop/consent-mode-v2.html",
+      "destination": "https://www.easytag.pro/shop/consent-mode-v2",
+      "permanent": true
+    },
+    {
+      "source": "/shop/supporto-5-ore.html",
+      "destination": "https://www.easytag.pro/shop/supporto-5-ore",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tracker-ecommerce.html",
+      "destination": "https://www.easytag.pro/shop/tracker-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/shop/index.html",
+      "destination": "https://www.easytag.pro/shop",
+      "permanent": true
+    },
+    {
+      "source": "/shop/dynamic-remarketing.html",
+      "destination": "https://www.easytag.pro/shop/dynamic-remarketing",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tag-email.html",
+      "destination": "https://www.easytag.pro/shop/tag-email",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tag-instagram.html",
+      "destination": "https://www.easytag.pro/shop/tag-instagram",
+      "permanent": true
+    },
+    {
+      "source": "/shop/contatti-3in1.html",
+      "destination": "https://www.easytag.pro/shop/contatti-3in1",
+      "permanent": true
+    },
+    {
+      "source": "/shop/tracking-click-telefono.html",
+      "destination": "https://www.easytag.pro/shop/tracking-click-telefono",
+      "permanent": true
+    },
+    {
+      "source": "/shop/supporto-20-ore.html",
+      "destination": "https://www.easytag.pro/shop/supporto-20-ore",
+      "permanent": true
+    },
+    {
+      "source": "/en/google-analytics-4.html",
+      "destination": "https://www.easytag.pro/en/google-analytics-4",
+      "permanent": true
+    },
+    {
+      "source": "/en/faq.html",
+      "destination": "https://www.easytag.pro/en/faq",
+      "permanent": true
+    },
+    {
+      "source": "/en/google-ads.html",
+      "destination": "https://www.easytag.pro/en/google-ads",
+      "permanent": true
+    },
+    {
+      "source": "/en/cookies.html",
+      "destination": "https://www.easytag.pro/en/cookies",
+      "permanent": true
+    },
+    {
+      "source": "/en/index.html",
+      "destination": "https://www.easytag.pro/en",
+      "permanent": true
+    },
+    {
+      "source": "/en/success.html",
+      "destination": "https://www.easytag.pro/en/success",
+      "permanent": true
+    },
+    {
+      "source": "/en/about.html",
+      "destination": "https://www.easytag.pro/en/about",
+      "permanent": true
+    },
+    {
+      "source": "/en/consent-mode.html",
+      "destination": "https://www.easytag.pro/en/consent-mode",
+      "permanent": true
+    },
+    {
+      "source": "/en/contact.html",
+      "destination": "https://www.easytag.pro/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/en/datalayer-architecture.html",
+      "destination": "https://www.easytag.pro/en/datalayer-architecture",
+      "permanent": true
+    },
+    {
+      "source": "/en/terms.html",
+      "destination": "https://www.easytag.pro/en/terms",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/consent-mode-v2.html",
+      "destination": "https://www.easytag.pro/en/shop/consent-mode-v2",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/phone-click-tracking.html",
+      "destination": "https://www.easytag.pro/en/shop/phone-click-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/social-tracking.html",
+      "destination": "https://www.easytag.pro/en/shop/social-tracking",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/index.html",
+      "destination": "https://www.easytag.pro/en/shop",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/email-tag.html",
+      "destination": "https://www.easytag.pro/en/shop/email-tag",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/dynamic-remarketing.html",
+      "destination": "https://www.easytag.pro/en/shop/dynamic-remarketing",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/support-20-hours.html",
+      "destination": "https://www.easytag.pro/en/shop/support-20-hours",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/instagram-tag.html",
+      "destination": "https://www.easytag.pro/en/shop/instagram-tag",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/ecommerce-tracker.html",
+      "destination": "https://www.easytag.pro/en/shop/ecommerce-tracker",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/facebook-tag.html",
+      "destination": "https://www.easytag.pro/en/shop/facebook-tag",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/linkedin-tag.html",
+      "destination": "https://www.easytag.pro/en/shop/linkedin-tag",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/support-5-hours.html",
+      "destination": "https://www.easytag.pro/en/shop/support-5-hours",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/contact-links.html",
+      "destination": "https://www.easytag.pro/en/shop/contact-links",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop/support-10-hours.html",
+      "destination": "https://www.easytag.pro/en/shop/support-10-hours",
+      "permanent": true
+    },
+    {
+      "source": "/it/",
+      "destination": "https://www.easytag.pro/",
       "permanent": true
     }
   ],
