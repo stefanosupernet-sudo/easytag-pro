@@ -12,7 +12,7 @@
         }
       ],
       "destination": "https://www.easytag.pro/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path*",
@@ -23,7 +23,7 @@
         }
       ],
       "destination": "https://www.easytag.pro/:path*",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/it",
@@ -33,567 +33,567 @@
     {
       "source": "/en/chi-siamo",
       "destination": "https://www.easytag.pro/en/about",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/chi-siamo.html",
       "destination": "https://www.easytag.pro/en/about",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/contatti",
       "destination": "https://www.easytag.pro/en/contact",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/contatti.html",
       "destination": "https://www.easytag.pro/en/contact",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/datalayer-architettura",
       "destination": "https://www.easytag.pro/en/datalayer-architecture",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/datalayer-architettura.html",
       "destination": "https://www.easytag.pro/en/datalayer-architecture",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/tag-google-analytics-4",
       "destination": "https://www.easytag.pro/en/google-analytics-4",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/tag-google-analytics-4.html",
       "destination": "https://www.easytag.pro/en/google-analytics-4",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/tag-nativo-google-ads",
       "destination": "https://www.easytag.pro/en/google-ads",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/tag-nativo-google-ads.html",
       "destination": "https://www.easytag.pro/en/google-ads",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tracking-click-telefono",
       "destination": "https://www.easytag.pro/en/shop/phone-click-tracking",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tracking-click-telefono.html",
       "destination": "https://www.easytag.pro/en/shop/phone-click-tracking",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tracking-social-6in1",
       "destination": "https://www.easytag.pro/en/shop/social-tracking",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tracking-social-6in1.html",
       "destination": "https://www.easytag.pro/en/shop/social-tracking",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/contatti-3in1",
       "destination": "https://www.easytag.pro/en/shop/contact-links",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/contatti-3in1.html",
       "destination": "https://www.easytag.pro/en/shop/contact-links",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/supporto-5-ore",
       "destination": "https://www.easytag.pro/en/shop/support-5-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/supporto-5-ore.html",
       "destination": "https://www.easytag.pro/en/shop/support-5-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/supporto-10-ore",
       "destination": "https://www.easytag.pro/en/shop/support-10-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/supporto-10-ore.html",
       "destination": "https://www.easytag.pro/en/shop/support-10-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/supporto-20-ore",
       "destination": "https://www.easytag.pro/en/shop/support-20-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/supporto-20-ore.html",
       "destination": "https://www.easytag.pro/en/shop/support-20-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tracker-ecommerce",
       "destination": "https://www.easytag.pro/en/shop/ecommerce-tracker",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tracker-ecommerce.html",
       "destination": "https://www.easytag.pro/en/shop/ecommerce-tracker",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-email",
       "destination": "https://www.easytag.pro/en/shop/email-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-email.html",
       "destination": "https://www.easytag.pro/en/shop/email-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-facebook",
       "destination": "https://www.easytag.pro/en/shop/facebook-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-facebook.html",
       "destination": "https://www.easytag.pro/en/shop/facebook-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-instagram",
       "destination": "https://www.easytag.pro/en/shop/instagram-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-instagram.html",
       "destination": "https://www.easytag.pro/en/shop/instagram-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-linkedin",
       "destination": "https://www.easytag.pro/en/shop/linkedin-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/tag-linkedin.html",
       "destination": "https://www.easytag.pro/en/shop/linkedin-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/index",
       "destination": "https://www.easytag.pro/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/index",
       "destination": "https://www.easytag.pro/shop",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/index",
       "destination": "https://www.easytag.pro/en",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/index",
       "destination": "https://www.easytag.pro/en/shop",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tracking-click-telefono",
       "destination": "https://www.easytag.pro/shop/tracking-click-telefono",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tracking-click-telefono.html",
       "destination": "https://www.easytag.pro/shop/tracking-click-telefono",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tracking-social-6in1",
       "destination": "https://www.easytag.pro/shop/tracking-social-6in1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tracking-social-6in1.html",
       "destination": "https://www.easytag.pro/shop/tracking-social-6in1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contatti-3in1",
       "destination": "https://www.easytag.pro/shop/contatti-3in1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contatti-3in1.html",
       "destination": "https://www.easytag.pro/shop/contatti-3in1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/supporto-5-ore",
       "destination": "https://www.easytag.pro/shop/supporto-5-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/supporto-5-ore.html",
       "destination": "https://www.easytag.pro/shop/supporto-5-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/supporto-10-ore",
       "destination": "https://www.easytag.pro/shop/supporto-10-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/supporto-10-ore.html",
       "destination": "https://www.easytag.pro/shop/supporto-10-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/supporto-20-ore",
       "destination": "https://www.easytag.pro/shop/supporto-20-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/supporto-20-ore.html",
       "destination": "https://www.easytag.pro/shop/supporto-20-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tracker-ecommerce",
       "destination": "https://www.easytag.pro/shop/tracker-ecommerce",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tracker-ecommerce.html",
       "destination": "https://www.easytag.pro/shop/tracker-ecommerce",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/dynamic-remarketing",
       "destination": "https://www.easytag.pro/shop/dynamic-remarketing",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/dynamic-remarketing.html",
       "destination": "https://www.easytag.pro/shop/dynamic-remarketing",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-email",
       "destination": "https://www.easytag.pro/shop/tag-email",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-email.html",
       "destination": "https://www.easytag.pro/shop/tag-email",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-facebook",
       "destination": "https://www.easytag.pro/shop/tag-facebook",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-facebook.html",
       "destination": "https://www.easytag.pro/shop/tag-facebook",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-instagram",
       "destination": "https://www.easytag.pro/shop/tag-instagram",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-instagram.html",
       "destination": "https://www.easytag.pro/shop/tag-instagram",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-linkedin",
       "destination": "https://www.easytag.pro/shop/tag-linkedin",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-linkedin.html",
       "destination": "https://www.easytag.pro/shop/tag-linkedin",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/consent-mode-v2",
       "destination": "https://www.easytag.pro/shop/consent-mode-v2",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/consent-mode-v2.html",
       "destination": "https://www.easytag.pro/shop/consent-mode-v2",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/chi-siamo.html",
       "destination": "https://www.easytag.pro/chi-siamo",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-nativo-google-ads.html",
       "destination": "https://www.easytag.pro/tag-nativo-google-ads",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/faq.html",
       "destination": "https://www.easytag.pro/faq",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/contatti.html",
       "destination": "https://www.easytag.pro/contatti",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/index.html",
       "destination": "https://www.easytag.pro/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/success.html",
       "destination": "https://www.easytag.pro/success",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/termini.html",
       "destination": "https://www.easytag.pro/termini",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/consent-mode.html",
       "destination": "https://www.easytag.pro/consent-mode",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/cookie.html",
       "destination": "https://www.easytag.pro/cookie",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/datalayer-architettura.html",
       "destination": "https://www.easytag.pro/datalayer-architettura",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tag-google-analytics-4.html",
       "destination": "https://www.easytag.pro/tag-google-analytics-4",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tag-facebook.html",
       "destination": "https://www.easytag.pro/shop/tag-facebook",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tag-linkedin.html",
       "destination": "https://www.easytag.pro/shop/tag-linkedin",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tracking-social-6in1.html",
       "destination": "https://www.easytag.pro/shop/tracking-social-6in1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/supporto-10-ore.html",
       "destination": "https://www.easytag.pro/shop/supporto-10-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/consent-mode-v2.html",
       "destination": "https://www.easytag.pro/shop/consent-mode-v2",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/supporto-5-ore.html",
       "destination": "https://www.easytag.pro/shop/supporto-5-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tracker-ecommerce.html",
       "destination": "https://www.easytag.pro/shop/tracker-ecommerce",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/index.html",
       "destination": "https://www.easytag.pro/shop",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/dynamic-remarketing.html",
       "destination": "https://www.easytag.pro/shop/dynamic-remarketing",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tag-email.html",
       "destination": "https://www.easytag.pro/shop/tag-email",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tag-instagram.html",
       "destination": "https://www.easytag.pro/shop/tag-instagram",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/contatti-3in1.html",
       "destination": "https://www.easytag.pro/shop/contatti-3in1",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/tracking-click-telefono.html",
       "destination": "https://www.easytag.pro/shop/tracking-click-telefono",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/shop/supporto-20-ore.html",
       "destination": "https://www.easytag.pro/shop/supporto-20-ore",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/google-analytics-4.html",
       "destination": "https://www.easytag.pro/en/google-analytics-4",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/faq.html",
       "destination": "https://www.easytag.pro/en/faq",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/google-ads.html",
       "destination": "https://www.easytag.pro/en/google-ads",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/cookies.html",
       "destination": "https://www.easytag.pro/en/cookies",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/index.html",
       "destination": "https://www.easytag.pro/en",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/success.html",
       "destination": "https://www.easytag.pro/en/success",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/about.html",
       "destination": "https://www.easytag.pro/en/about",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/consent-mode.html",
       "destination": "https://www.easytag.pro/en/consent-mode",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/contact.html",
       "destination": "https://www.easytag.pro/en/contact",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/datalayer-architecture.html",
       "destination": "https://www.easytag.pro/en/datalayer-architecture",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/terms.html",
       "destination": "https://www.easytag.pro/en/terms",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/consent-mode-v2.html",
       "destination": "https://www.easytag.pro/en/shop/consent-mode-v2",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/phone-click-tracking.html",
       "destination": "https://www.easytag.pro/en/shop/phone-click-tracking",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/social-tracking.html",
       "destination": "https://www.easytag.pro/en/shop/social-tracking",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/index.html",
       "destination": "https://www.easytag.pro/en/shop",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/email-tag.html",
       "destination": "https://www.easytag.pro/en/shop/email-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/dynamic-remarketing.html",
       "destination": "https://www.easytag.pro/en/shop/dynamic-remarketing",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/support-20-hours.html",
       "destination": "https://www.easytag.pro/en/shop/support-20-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/instagram-tag.html",
       "destination": "https://www.easytag.pro/en/shop/instagram-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/ecommerce-tracker.html",
       "destination": "https://www.easytag.pro/en/shop/ecommerce-tracker",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/facebook-tag.html",
       "destination": "https://www.easytag.pro/en/shop/facebook-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/linkedin-tag.html",
       "destination": "https://www.easytag.pro/en/shop/linkedin-tag",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/support-5-hours.html",
       "destination": "https://www.easytag.pro/en/shop/support-5-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/contact-links.html",
       "destination": "https://www.easytag.pro/en/shop/contact-links",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/en/shop/support-10-hours.html",
       "destination": "https://www.easytag.pro/en/shop/support-10-hours",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/it/",
       "destination": "https://www.easytag.pro/",
-      "permanent": true
+      "statusCode": 301
     }
   ],
   "headers": [
