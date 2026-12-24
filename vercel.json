@@ -5,13 +5,23 @@
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "easytag-pro.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "easytag-pro.vercel.app"
+        }
+      ],
       "destination": "https://www.easytag.pro/",
       "permanent": true
     },
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "easytag-pro.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "easytag-pro.vercel.app"
+        }
+      ],
       "destination": "https://www.easytag.pro/:path*",
       "permanent": true
     },
@@ -377,5 +387,8 @@
         }
       ]
     }
-  ]
+  ],
+  "proxy": {
+    "entrypoint": "proxy.js"
+  }
 }

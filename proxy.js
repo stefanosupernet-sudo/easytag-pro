@@ -47,7 +47,7 @@ export function canonicalPath(pathname) {
   return path || "/";
 }
 
-export default function middleware(request) {
+export default function proxy(request) {
   const current = new URL(request.url);
   if (
     current.pathname.startsWith("/assets/") ||
