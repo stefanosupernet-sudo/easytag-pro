@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
     {
@@ -643,7 +643,202 @@
       ]
     }
   ],
-  "proxy": {
-    "entrypoint": "proxy.js"
-  }
+  "rewrites": [
+    {
+      "source": "/chi-siamo",
+      "destination": "/chi-siamo.html"
+    },
+    {
+      "source": "/consent-mode",
+      "destination": "/consent-mode.html"
+    },
+    {
+      "source": "/contatti",
+      "destination": "/contatti.html"
+    },
+    {
+      "source": "/cookie",
+      "destination": "/cookie.html"
+    },
+    {
+      "source": "/datalayer-architettura",
+      "destination": "/datalayer-architettura.html"
+    },
+    {
+      "source": "/en/about",
+      "destination": "/en/about.html"
+    },
+    {
+      "source": "/en/consent-mode",
+      "destination": "/en/consent-mode.html"
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/en/contact.html"
+    },
+    {
+      "source": "/en/cookies",
+      "destination": "/en/cookies.html"
+    },
+    {
+      "source": "/en/datalayer-architecture",
+      "destination": "/en/datalayer-architecture.html"
+    },
+    {
+      "source": "/en/faq",
+      "destination": "/en/faq.html"
+    },
+    {
+      "source": "/en/google-ads",
+      "destination": "/en/google-ads.html"
+    },
+    {
+      "source": "/en/google-analytics-4",
+      "destination": "/en/google-analytics-4.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/en/index.html"
+    },
+    {
+      "source": "/en/shop/consent-mode-v2",
+      "destination": "/en/shop/consent-mode-v2.html"
+    },
+    {
+      "source": "/en/shop/contact-links",
+      "destination": "/en/shop/contact-links.html"
+    },
+    {
+      "source": "/en/shop/dynamic-remarketing",
+      "destination": "/en/shop/dynamic-remarketing.html"
+    },
+    {
+      "source": "/en/shop/ecommerce-tracker",
+      "destination": "/en/shop/ecommerce-tracker.html"
+    },
+    {
+      "source": "/en/shop/email-tag",
+      "destination": "/en/shop/email-tag.html"
+    },
+    {
+      "source": "/en/shop/facebook-tag",
+      "destination": "/en/shop/facebook-tag.html"
+    },
+    {
+      "source": "/en/shop",
+      "destination": "/en/shop/index.html"
+    },
+    {
+      "source": "/en/shop/instagram-tag",
+      "destination": "/en/shop/instagram-tag.html"
+    },
+    {
+      "source": "/en/shop/linkedin-tag",
+      "destination": "/en/shop/linkedin-tag.html"
+    },
+    {
+      "source": "/en/shop/phone-click-tracking",
+      "destination": "/en/shop/phone-click-tracking.html"
+    },
+    {
+      "source": "/en/shop/social-tracking",
+      "destination": "/en/shop/social-tracking.html"
+    },
+    {
+      "source": "/en/shop/support-10-hours",
+      "destination": "/en/shop/support-10-hours.html"
+    },
+    {
+      "source": "/en/shop/support-20-hours",
+      "destination": "/en/shop/support-20-hours.html"
+    },
+    {
+      "source": "/en/shop/support-5-hours",
+      "destination": "/en/shop/support-5-hours.html"
+    },
+    {
+      "source": "/en/success",
+      "destination": "/en/success.html"
+    },
+    {
+      "source": "/en/terms",
+      "destination": "/en/terms.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/shop/consent-mode-v2",
+      "destination": "/shop/consent-mode-v2.html"
+    },
+    {
+      "source": "/shop/contatti-3in1",
+      "destination": "/shop/contatti-3in1.html"
+    },
+    {
+      "source": "/shop/dynamic-remarketing",
+      "destination": "/shop/dynamic-remarketing.html"
+    },
+    {
+      "source": "/shop",
+      "destination": "/shop/index.html"
+    },
+    {
+      "source": "/shop/supporto-10-ore",
+      "destination": "/shop/supporto-10-ore.html"
+    },
+    {
+      "source": "/shop/supporto-20-ore",
+      "destination": "/shop/supporto-20-ore.html"
+    },
+    {
+      "source": "/shop/supporto-5-ore",
+      "destination": "/shop/supporto-5-ore.html"
+    },
+    {
+      "source": "/shop/tag-email",
+      "destination": "/shop/tag-email.html"
+    },
+    {
+      "source": "/shop/tag-facebook",
+      "destination": "/shop/tag-facebook.html"
+    },
+    {
+      "source": "/shop/tag-instagram",
+      "destination": "/shop/tag-instagram.html"
+    },
+    {
+      "source": "/shop/tag-linkedin",
+      "destination": "/shop/tag-linkedin.html"
+    },
+    {
+      "source": "/shop/tracker-ecommerce",
+      "destination": "/shop/tracker-ecommerce.html"
+    },
+    {
+      "source": "/shop/tracking-click-telefono",
+      "destination": "/shop/tracking-click-telefono.html"
+    },
+    {
+      "source": "/shop/tracking-social-6in1",
+      "destination": "/shop/tracking-social-6in1.html"
+    },
+    {
+      "source": "/success",
+      "destination": "/success.html"
+    },
+    {
+      "source": "/tag-google-analytics-4",
+      "destination": "/tag-google-analytics-4.html"
+    },
+    {
+      "source": "/tag-nativo-google-ads",
+      "destination": "/tag-nativo-google-ads.html"
+    },
+    {
+      "source": "/termini",
+      "destination": "/termini.html"
+    }
+  ]
 }
