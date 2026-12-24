@@ -17,8 +17,8 @@
     },
     {
       "source": "/it",
-      "destination": "/",
-      "permanent": true
+      "destination": "https://www.easytag.pro/",
+      "statusCode": 301
     },
     {
       "source": "/en/chi-siamo",
